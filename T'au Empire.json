@@ -6587,7 +6587,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           }
         ],
         "entryLinks": [
@@ -7304,7 +7304,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 50
+            "value": 40
           }
         ],
         "entryLinks": [
@@ -10427,7 +10427,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -26960,7 +26960,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -33706,7 +33706,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 360
           },
           {
             "name": "Crusade Points",
@@ -66924,7 +66924,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 240
+            "value": 250
           },
           {
             "name": "Crusade Points",
