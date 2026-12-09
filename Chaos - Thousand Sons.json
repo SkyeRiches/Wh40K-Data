@@ -7764,13 +7764,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "6fe0-3dbe-f7e0-10bb"
-                  },
-                  {
-                    "name": "Mutant",
-                    "id": "7565-7920-67c2-03a8",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "3cd9-0f56-c0d3-d5bc"
                   }
                 ],
                 "constraints": [
@@ -7852,11 +7845,11 @@
                     "targetId": "7d80-2de5-816e-9d2b"
                   },
                   {
-                    "name": "Priority Assets",
-                    "id": "f243-8da6-7303-46be",
+                    "name": "Rubricae Detachment",
+                    "id": "d305-d0c5-2e2b-8c98",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "0936-9767-1cc7-52ae"
+                    "targetId": "bb35-30af-0820-c0a8"
                   }
                 ],
                 "constraints": [
@@ -8146,13 +8139,6 @@
                 "import": true,
                 "type": "upgrade",
                 "categoryLinks": [
-                  {
-                    "name": "Mutant",
-                    "id": "7c79-8c00-34da-0a3d",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "3cd9-0f56-c0d3-d5bc"
-                  },
                   {
                     "name": "Reconnaissance",
                     "id": "d416-d77f-3159-afdc",
