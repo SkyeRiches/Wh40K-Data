@@ -7515,13 +7515,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "1cc1-f11a-4e8f-1bcc"
-                  },
-                  {
-                    "name": "2DP Detachment",
-                    "id": "a827-7b4b-8a30-8fd8",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "7d80-2de5-816e-9d2b"
                   }
                 ],
                 "constraints": [
@@ -7836,13 +7829,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "1cc1-f11a-4e8f-1bcc"
-                  },
-                  {
-                    "name": "2DP Detachment",
-                    "id": "f6de-cbbf-0f78-dacf",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "7d80-2de5-816e-9d2b"
                   },
                   {
                     "name": "Rubricae Detachment",
