@@ -11588,13 +11588,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "7d80-2de5-816e-9d2b"
-                  },
-                  {
-                    "name": "Priority Assets",
-                    "id": "5e2a-37f4-b570-4c5f",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "0936-9767-1cc7-52ae"
                   }
                 ],
                 "constraints": [
@@ -11962,13 +11955,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "7d80-2de5-816e-9d2b"
-                  },
-                  {
-                    "name": "Take and Hold",
-                    "id": "bb5c-9393-fda6-682b",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "1cc1-f11a-4e8f-1bcc"
                   }
                 ],
                 "constraints": [
@@ -12115,11 +12101,11 @@
                     "targetId": "552b-883f-cd4f-4ca1"
                   },
                   {
-                    "name": "Disruption",
+                    "name": "Reconnaissance",
                     "id": "40e2-6e64-390d-c23b",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
+                    "targetId": "b4a7-5083-fe94-4d24"
                   }
                 ],
                 "constraints": [
@@ -12199,13 +12185,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "6fe0-3dbe-f7e0-10bb"
-                  },
-                  {
-                    "name": "Disruption",
-                    "id": "5b26-8958-64d8-62a1",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
                   }
                 ],
                 "constraints": [
@@ -12357,11 +12336,11 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Disruption",
+                    "name": "Purge the Foe",
                     "id": "40af-bd0b-294f-a966",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "ecf8-cf72-7d5b-1b5b"
+                    "targetId": "6fe0-3dbe-f7e0-10bb"
                   }
                 ],
                 "constraints": [

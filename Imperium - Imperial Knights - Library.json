@@ -27930,13 +27930,6 @@
                 "hidden": false,
                 "primary": false,
                 "targetId": "7d80-2de5-816e-9d2b"
-              },
-              {
-                "name": "Reconnaissance",
-                "id": "58e0-fc1f-8b83-727d",
-                "hidden": false,
-                "primary": false,
-                "targetId": "b4a7-5083-fe94-4d24"
               }
             ],
             "constraints": [
