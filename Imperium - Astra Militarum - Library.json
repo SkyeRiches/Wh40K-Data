@@ -131821,14 +131821,13 @@
             "value": 130,
             "conditions": [
               {
-                "childId": "model",
+                "id": "3d4f-87bf-8658-6de3",
+                "childId": "e046-1c42-b07a-0c8c",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
                 "scope": "b566-8903-3a36-62f1",
                 "shared": true,
-                "type": "greaterThan",
-                "value": 1
+                "type": "atLeast",
+                "value": 2
               }
             ]
           },
