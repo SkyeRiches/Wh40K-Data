@@ -46474,7 +46474,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -47719,7 +47719,7 @@
             ]
           },
           {
-            "name": "Diabolic Servant",
+            "name": "Diabolic Savant",
             "id": "5ccc-1a90-1727-663f",
             "comment": "Changehost",
             "hidden": false,
@@ -47743,7 +47743,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -47832,7 +47832,7 @@
             ],
             "profiles": [
               {
-                "name": "Diabolic Servant",
+                "name": "Diabolic Savant",
                 "id": "e4d0-035b-ed2c-24f2",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -49067,7 +49067,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -49715,7 +49715,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 30
               },
               {
                 "name": "Crusade Points",
