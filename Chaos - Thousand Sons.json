@@ -359,6 +359,23 @@
             "value": 1
           }
         ]
+      },
+      {
+        "name": "Rubricae Detachment",
+        "id": "bb35-30af-0820-c0a8",
+        "comment": "Detachment tag",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "f453-d9c4-f354-34ba",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ]
       }
     ],
     "entryLinks": [
@@ -7505,13 +7522,6 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "7d80-2de5-816e-9d2b"
-                  },
-                  {
-                    "name": "Reconnaissance",
-                    "id": "e6bd-1823-19b9-3028",
-                    "hidden": false,
-                    "primary": false,
-                    "targetId": "b4a7-5083-fe94-4d24"
                   }
                 ],
                 "constraints": [
@@ -7589,6 +7599,13 @@
                     "hidden": false,
                     "primary": false,
                     "targetId": "0936-9767-1cc7-52ae"
+                  },
+                  {
+                    "name": "Purge the Foe",
+                    "id": "2589-d673-f7ca-01fd",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "6fe0-3dbe-f7e0-10bb"
                   },
                   {
                     "name": "3DP Detachment",
@@ -7979,11 +7996,18 @@
                 "type": "upgrade",
                 "categoryLinks": [
                   {
-                    "name": "Take and Hold",
+                    "name": "Priority Assets",
                     "id": "4135-e96e-3f6c-08a1",
                     "hidden": false,
                     "primary": false,
-                    "targetId": "1cc1-f11a-4e8f-1bcc"
+                    "targetId": "0936-9767-1cc7-52ae"
+                  },
+                  {
+                    "name": "Rubricae Detachment",
+                    "id": "b0f5-c4f4-4630-4a1a",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "bb35-30af-0820-c0a8"
                   }
                 ],
                 "constraints": [
@@ -28837,7 +28861,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 185
           },
           {
             "name": "Crusade Points",
@@ -29775,7 +29799,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -30066,7 +30090,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
