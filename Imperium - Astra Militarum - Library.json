@@ -131816,22 +131816,6 @@
         ],
         "modifiers": [
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 130,
-            "conditions": [
-              {
-                "id": "3d4f-87bf-8658-6de3",
-                "childId": "e046-1c42-b07a-0c8c",
-                "field": "selections",
-                "scope": "b566-8903-3a36-62f1",
-                "shared": true,
-                "type": "atLeast",
-                "value": 2
-              }
-            ]
-          },
-          {
             "field": "category",
             "type": "set-primary",
             "value": "8247-35f6-ec2a-7caa",
@@ -131843,6 +131827,23 @@
                 "shared": true,
                 "type": "instanceOf",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 100,
+            "conditions": [
+              {
+                "childId": "model",
+                "childName": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 2
               }
             ]
           },
