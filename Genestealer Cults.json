@@ -32150,13 +32150,13 @@
         "type": "model",
         "associations": [
           {
-            "name": "Leading",
+            "name": "Supporting",
             "id": "65d0-61b5-5cfd-714b",
             "action": "group",
             "childId": "unit",
             "childName": "unit",
             "includeChildSelections": true,
-            "label": "Leader",
+            "label": "Supported by",
             "max": 1,
             "min": 0,
             "scope": "force",
@@ -32243,11 +32243,11 @@
             "targetId": "2c56-6d8a-3aca-5441"
           },
           {
-            "name": "Leader",
+            "name": "Support",
             "id": "948f-70d0-ae7f-41d0",
             "hidden": false,
             "primary": false,
-            "targetId": "1556-9b56-fba6-4370"
+            "targetId": "7dcd-7f61-69a7-0294"
           }
         ],
         "constraints": [
@@ -32396,7 +32396,7 @@
             ]
           },
           {
-            "name": "Leader",
+            "name": "Support",
             "id": "f8f1-9a15-9967-d952",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
