@@ -30622,6 +30622,25 @@
                 "value": "90e5-df16-1a50-2974"
               }
             ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cd34-c1c8-b382-a8c9",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "51b2-306e-1021-d207",
@@ -30660,25 +30679,6 @@
                     ]
                   }
                 ]
-              }
-            ]
-          }
-        ],
-        "modifiers": [
-          {
-            "field": "cd34-c1c8-b382-a8c9",
-            "type": "set",
-            "value": 2,
-            "conditions": [
-              {
-                "childId": "d62d-db22-4893-4bc0",
-                "childName": "1. Incursion (1000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
               }
             ]
           }
