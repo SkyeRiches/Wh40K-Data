@@ -9143,7 +9143,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 330
+            "value": 350
           },
           {
             "name": "Crusade Points",
@@ -10760,7 +10760,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -12409,7 +12409,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -14002,7 +14002,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -14305,7 +14305,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 330,
+            "value": 340,
             "conditions": [
               {
                 "childId": "model",
@@ -21036,7 +21036,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -21307,7 +21307,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 270,
             "conditions": [
               {
                 "childId": "model",
@@ -26504,7 +26504,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -29573,7 +29573,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -31251,7 +31251,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -39006,7 +39006,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -43870,7 +43870,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",

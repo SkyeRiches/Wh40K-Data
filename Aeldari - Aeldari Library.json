@@ -68610,7 +68610,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -73470,7 +73470,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -75961,7 +75961,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -76275,7 +76275,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 160,
+            "value": 150,
             "conditions": [
               {
                 "childId": "model",
@@ -78649,7 +78649,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 155
           }
         ],
         "entryLinks": [
@@ -87597,7 +87597,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 225
           },
           {
             "name": "Crusade Points",
@@ -133841,7 +133841,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -136483,7 +136483,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -152144,20 +152144,6 @@
             "type": "upgrade",
             "categoryLinks": [
               {
-                "name": "Purge the Foe",
-                "id": "97cf-f455-455f-b8b4",
-                "hidden": false,
-                "primary": false,
-                "targetId": "6fe0-3dbe-f7e0-10bb"
-              },
-              {
-                "name": "3DP Detachment",
-                "id": "e26e-0a93-747a-12c3",
-                "hidden": false,
-                "primary": false,
-                "targetId": "7d80-2de5-816e-9d2b"
-              },
-              {
                 "name": "Priority Assets",
                 "id": "5594-5857-a075-89f1",
                 "hidden": false,
@@ -152210,7 +152196,7 @@
               {
                 "name": "Detachment Points",
                 "typeId": "82ae-1066-5107-6ae0",
-                "value": 3
+                "value": 2
               },
               {
                 "name": "Enhancements",
