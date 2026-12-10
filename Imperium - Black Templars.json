@@ -424,7 +424,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -1207,7 +1207,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -3573,7 +3573,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -3849,7 +3849,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 130,
             "conditions": [
               {
                 "id": "8c55-cc1f-8b59-6cc0",
@@ -3866,7 +3866,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 250,
+            "value": 235,
             "conditionGroups": [
               {
                 "type": "and",
@@ -3896,7 +3896,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 260,
             "conditions": [
               {
                 "id": "296d-05da-c4b1-b708",
@@ -7953,7 +7953,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -8465,6 +8465,13 @@
                     "import": true,
                     "targetId": "85a1-c939-4855-aa58",
                     "type": "selectionEntry",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -8928,7 +8935,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 200
           },
           {
             "name": "Crusade Points",
@@ -9741,7 +9748,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -10475,7 +10482,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 0
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -10815,7 +10822,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
