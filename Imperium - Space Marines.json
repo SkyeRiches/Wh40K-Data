@@ -153802,7 +153802,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 380,
+            "value": 400,
             "conditions": [
               {
                 "childId": "model",
@@ -218000,6 +218000,13 @@
                     "sortIndex": 2,
                     "targetId": "5a2-c6a5-9b4b-605f",
                     "type": "selectionEntry",
+                    "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -218215,6 +218222,13 @@
                     "shared": true,
                     "type": "max",
                     "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
                   }
                 ],
                 "infoLinks": [
@@ -218759,7 +218773,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 5
+                    "value": 10
                   },
                   {
                     "name": "Crusade Points",
@@ -218922,6 +218936,13 @@
                     "shared": true,
                     "type": "max",
                     "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 5
                   }
                 ],
                 "entryLinks": [
