@@ -37216,7 +37216,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 5
+                        "value": 10
                       },
                       {
                         "name": "Crusade Points",
@@ -38694,7 +38694,58 @@
                         "import": true,
                         "targetId": "5a2-c6a5-9b4b-605f",
                         "type": "selectionEntry",
-
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          },
+                          {
+                            "name": "Crusade Points",
+                            "typeId": "b03b-c239-15a5-da55",
+                            "value": 0
+                          },
+                          {
+                            "name": "Crusade: Battle Honours",
+                            "typeId": "75bb-ded1-c86d-bdf0",
+                            "value": 0
+                          },
+                          {
+                            "name": "Crusade: Experience",
+                            "typeId": "a623-fe74-1d33-cddf",
+                            "value": 0
+                          },
+                          {
+                            "name": "Crusade: Weapon Modifications",
+                            "typeId": "716d-91b7-d55a-1022",
+                            "value": 0
+                          },
+                          {
+                            "name": "Blackstone Fragments",
+                            "typeId": "ac6b-ced3-9b5e-9a6e",
+                            "value": 0
+                          },
+                          {
+                            "name": "Detachment Points",
+                            "typeId": "82ae-1066-5107-6ae0",
+                            "value": 0
+                          },
+                          {
+                            "name": "Enhancements",
+                            "typeId": "f759-1bc4-cb3a-f0d2",
+                            "value": 0
+                          },
+                          {
+                            "name": "Honour Points",
+                            "typeId": "8135-9a2f-6627-09e2",
+                            "value": 0
+                          },
+                          {
+                            "name": "Relic Fragments",
+                            "typeId": "0ece-6541-4662-ece2",
+                            "value": 0
+                          }
+                        ],
                         "entryLinks": [
                           {
                             "name": "Weapon Modifications",
@@ -38900,6 +38951,13 @@
                     "import": true,
                     "targetId": "5a2-c6a5-9b4b-605f",
                     "type": "selectionEntry",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ],
                     "constraints": [
                       {
                         "id": "c48e-22d0-9e81-6bcb",
@@ -39251,51 +39309,6 @@
                             "name": "pts",
                             "typeId": "51b2-306e-1021-d207",
                             "value": 5
-                          },
-                          {
-                            "name": "Crusade Points",
-                            "typeId": "b03b-c239-15a5-da55",
-                            "value": 0
-                          },
-                          {
-                            "name": "Crusade: Battle Honours",
-                            "typeId": "75bb-ded1-c86d-bdf0",
-                            "value": 0
-                          },
-                          {
-                            "name": "Crusade: Experience",
-                            "typeId": "a623-fe74-1d33-cddf",
-                            "value": 0
-                          },
-                          {
-                            "name": "Crusade: Weapon Modifications",
-                            "typeId": "716d-91b7-d55a-1022",
-                            "value": 0
-                          },
-                          {
-                            "name": "Blackstone Fragments",
-                            "typeId": "ac6b-ced3-9b5e-9a6e",
-                            "value": 0
-                          },
-                          {
-                            "name": "Detachment Points",
-                            "typeId": "82ae-1066-5107-6ae0",
-                            "value": 0
-                          },
-                          {
-                            "name": "Enhancements",
-                            "typeId": "f759-1bc4-cb3a-f0d2",
-                            "value": 0
-                          },
-                          {
-                            "name": "Honour Points",
-                            "typeId": "8135-9a2f-6627-09e2",
-                            "value": 0
-                          },
-                          {
-                            "name": "Relic Fragments",
-                            "typeId": "0ece-6541-4662-ece2",
-                            "value": 0
                           }
                         ]
                       },
@@ -65523,7 +65536,59 @@
                         "hidden": false,
                         "import": true,
                         "targetId": "631b-bd1f-e76a-e166",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          },
+                          {
+                            "name": "Crusade Points",
+                            "typeId": "b03b-c239-15a5-da55",
+                            "value": 0
+                          },
+                          {
+                            "name": "Crusade: Battle Honours",
+                            "typeId": "75bb-ded1-c86d-bdf0",
+                            "value": 0
+                          },
+                          {
+                            "name": "Crusade: Experience",
+                            "typeId": "a623-fe74-1d33-cddf",
+                            "value": 0
+                          },
+                          {
+                            "name": "Crusade: Weapon Modifications",
+                            "typeId": "716d-91b7-d55a-1022",
+                            "value": 0
+                          },
+                          {
+                            "name": "Blackstone Fragments",
+                            "typeId": "ac6b-ced3-9b5e-9a6e",
+                            "value": 0
+                          },
+                          {
+                            "name": "Detachment Points",
+                            "typeId": "82ae-1066-5107-6ae0",
+                            "value": 0
+                          },
+                          {
+                            "name": "Enhancements",
+                            "typeId": "f759-1bc4-cb3a-f0d2",
+                            "value": 0
+                          },
+                          {
+                            "name": "Honour Points",
+                            "typeId": "8135-9a2f-6627-09e2",
+                            "value": 0
+                          },
+                          {
+                            "name": "Relic Fragments",
+                            "typeId": "0ece-6541-4662-ece2",
+                            "value": 0
+                          }
+                        ],
                         "constraints": [
                           {
                             "id": "608b-58c9-7ce4-1563",
