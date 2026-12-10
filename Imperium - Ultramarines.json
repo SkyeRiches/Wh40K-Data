@@ -2429,7 +2429,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 415
+            "value": 430
           },
           {
             "name": "Crusade Points",
@@ -6912,7 +6912,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 200
           },
           {
             "name": "Crusade Points",
@@ -10275,7 +10275,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -11558,6 +11558,16 @@
                     "scope": "self",
                     "shared": true,
                     "sortIndex": 7,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c7d2-a98d-4ad2-c426",
+                    "childName": "Vanguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 8,
                     "type": "instanceOf",
                     "value": 1
                   }

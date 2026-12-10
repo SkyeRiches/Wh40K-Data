@@ -677,7 +677,7 @@
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
-                    "sortIndex": 6,
+                    "sortIndex": 7,
                     "type": "instanceOf",
                     "value": 1
                   },
@@ -688,6 +688,16 @@
                     "scope": "self",
                     "shared": true,
                     "sortIndex": 2,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "e05e-b4e4-6db0-5d42",
+                    "childName": "Sternguard Veteran Squad",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 6,
                     "type": "instanceOf",
                     "value": 1
                   }
