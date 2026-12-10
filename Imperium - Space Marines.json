@@ -218001,11 +218001,11 @@
                     "targetId": "5a2-c6a5-9b4b-605f",
                     "type": "selectionEntry",
                     "costs": [
-                          {
-                            "name": "pts",
-                            "typeId": "51b2-306e-1021-d207",
-                            "value": 5
-                          }
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
                     ],
                     "entryLinks": [
                       {
@@ -218129,6 +218129,13 @@
                     "sortIndex": 2,
                     "targetId": "5a2-c6a5-9b4b-605f",
                     "type": "selectionEntry",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -218383,6 +218390,13 @@
                     "sortIndex": 2,
                     "targetId": "5a2-c6a5-9b4b-605f",
                     "type": "selectionEntry",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
