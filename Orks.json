@@ -2163,7 +2163,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -7168,6 +7168,15 @@
                   {
                     "childId": "1c75-96a5-5598-2cd",
                     "childName": "Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "5fdd-439f-4933-3811",
+                    "childName": "Lootas",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -18325,7 +18334,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 325
+            "value": 305
           },
           {
             "name": "Crusade Points",
@@ -19726,7 +19735,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 80,
+            "value": 90,
             "conditions": [
               {
                 "childId": "model",
@@ -21595,7 +21604,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 185
           },
           {
             "name": "Crusade Points",
@@ -22890,7 +22899,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 285,
             "conditions": [
               {
                 "childId": "model",
@@ -23470,7 +23479,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -27384,6 +27393,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "5fdd-439f-4933-3811",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "53b0-fb83-5e75-9a51",
                     "childName": "Mek Gunz",
                     "field": "selections",
@@ -27506,7 +27524,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -29667,7 +29685,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 345
+            "value": 325
           },
           {
             "name": "Crusade Points",
@@ -31074,7 +31092,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 30
+            "value": 25
           },
           {
             "name": "Crusade Points",
@@ -31731,7 +31749,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -32108,7 +32126,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 230,
+            "value": 220,
             "conditions": [
               {
                 "childId": "model",
@@ -32123,7 +32141,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 30,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -33858,8 +33876,26 @@
                     "value": 1
                   },
                   {
+                    "childId": "6299-5af-5-1b59",
+                    "childName": "Burna Boyz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "fe29-da32-d3db-1192",
                     "childName": "Flash Gitz",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "5fdd-439f-4933-3811",
+                    "childName": "Lootas",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -35594,7 +35630,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -35880,7 +35916,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 240,
             "conditions": [
               {
                 "childId": "model",
@@ -37659,7 +37695,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -38114,7 +38150,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -38814,7 +38850,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -39852,7 +39888,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -55787,6 +55823,15 @@
                     "value": 1
                   },
                   {
+                    "childId": "5fdd-439f-4933-3811",
+                    "childName": "Lootas",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
                     "childId": "53b0-fb83-5e75-9a51",
                     "childName": "Mek Gunz",
                     "field": "selections",
@@ -57651,7 +57696,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -66530,7 +66575,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 165
           },
           {
             "name": "Crusade Points",
@@ -66852,7 +66897,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 25,
             "conditionGroups": [
               {
                 "type": "and",
@@ -67631,7 +67676,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -76125,7 +76170,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",
@@ -88634,7 +88679,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",
