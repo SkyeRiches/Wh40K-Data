@@ -171242,6 +171242,13 @@
                 "id": "71c4-fb17-d51f-4ef4",
                 "primary": false,
                 "targetId": "b4a7-5083-fe94-4d24"
+              },
+              {
+                "name": "Ironstorm Detachment",
+                "id": "ec06-4ba0-8bbd-e771",
+                "hidden": false,
+                "primary": false,
+                "targetId": "7705-70aa-c8af-7d21"
               }
             ],
             "constraints": [
