@@ -611,7 +611,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "^^**Tactical Leader (Once per battle round, per army):**^^ When you target this unit with a ^^**core stratagem**^^, that use is -1 CP.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -7665,6 +7665,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deep Strike",
             "id": "e09e-913c-8134-757b",
             "hidden": false,
@@ -8411,6 +8418,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deep Strike",
             "id": "14-5133-4c03-b851",
@@ -9220,6 +9234,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deep Strike",
             "id": "e21a-e2fc-96f0-af31",
@@ -10100,6 +10121,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deep Strike",
             "id": "4369-e175-5ac5-231b",

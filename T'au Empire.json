@@ -1456,7 +1456,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "^^**Tatical Leader (Once per battle round, per army):**^^ When you target this unit with a ^^**core stratagem**^^, that use is -1 CP.",
+            "$text": "^^**Tactical Leader (Once per battle round, per army):**^^ When you target this unit with a ^^**core stratagem**^^, that use is -1 CP.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
