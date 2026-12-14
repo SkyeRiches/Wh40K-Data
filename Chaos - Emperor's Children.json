@@ -947,6 +947,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Leader",
             "id": "acec-5022-9d1a-5482",
             "hidden": false,
@@ -2191,6 +2198,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Leader",
             "id": "0bd1-a76c-0cef-2add",
@@ -6029,6 +6043,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "39c4-4d3c-782c-7e9e",
             "hidden": false,
@@ -6856,6 +6877,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "5f4f-93af-5794-83e9",
