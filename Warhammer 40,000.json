@@ -3476,6 +3476,20 @@
     ],
     "sharedProfiles": [
       {
+        "name": "Strategic Commander",
+        "id": "e0fa-3cbf-8c2d-1fb0",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "characteristics":[
+          {
+            "name": "Description",
+            "$text": "At the start of the battle round, if a model with this ability is your ^^**WARLORD**^^, gain 1CP.",
+            "typeId": "9b8f-694b-e5e-b573"
+          }
+        ]
+      },
+      {
         "name": "Fortification",
         "id": "fa4e-5ac8-11a6-78d2",
         "hidden": false,
