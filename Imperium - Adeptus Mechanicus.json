@@ -3100,6 +3100,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Doctrina Imperatives",
             "id": "26c9-c477-c655-d781",
             "hidden": false,
@@ -24208,6 +24215,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Leader",
             "id": "9e9d-d78c-46d2-1a09",
             "hidden": false,
@@ -26262,6 +26276,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Leader",
             "id": "a45f-f785-d90c-b13f",
@@ -41690,6 +41711,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Doctrina Imperatives",
             "id": "2b6e-12ec-7ec6-240b",
             "hidden": false,
@@ -56958,9 +56986,9 @@
             ],
             "rules": [
               {
-                "name": "Skitarii Hunter Cohort",
+                "name": "Stealth Optimisation",
                 "id": "66a8-d10b-deee-fe42",
-                "description": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth.",
+                "description": "In your opponent's Shooting phase, when an enemy unit is ^^**selected to shoot**^^, friendly ^^**SKITARII INFANTRY/SKITARII MOUNTED/IRONSTRIDER BALLISTARII**^^ units more than 12\" from that enemy unit have ^^**Stealth**^^ until that unit has shot.",
                 "hidden": false
               }
             ]
