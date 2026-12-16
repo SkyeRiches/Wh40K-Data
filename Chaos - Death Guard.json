@@ -8512,6 +8512,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "2099-59bb-13b6-5bda",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "e9c3-700c-6cb4-6859",
             "hidden": false,
@@ -8796,18 +8803,11 @@
             ]
           },
           {
-            "name": "Fevered Strategist",
-            "id": "0f8a-2008-862e-8af6",
+            "name": "Tactical Leader",
+            "id": "4a76-bd06-d5cf-b239",
             "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Once per Battle Round, one model from your army with this ability can use it when a friendly ^^**Death Guard^^** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that Stratagem by 1CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
           },
           {
             "name": "Miasma of Pestilence (Aura)",
@@ -9105,6 +9105,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "4898-4684-80a5-142f",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "bf37-327d-2b05-2680",
@@ -9732,6 +9739,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "910f-8f7f-11e1-0b5c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Nurgle's Gift (Aura)",
             "id": "a479-83fd-f742-47b4",
@@ -13021,6 +13035,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "e1f4-0e02-3e64-3234",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Nurgle's Gift (Aura)",
             "id": "ba99-1167-43aa-b571",
             "hidden": false,
@@ -13849,6 +13870,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "7a3f-88f0-231f-34ac",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Nurgle's Gift (Aura)",
             "id": "baf7-1281-3eba-e637",
             "hidden": false,
@@ -14155,7 +14183,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The first time a model with this ability is destroyed in a battle round, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining. Each model can only be set up in this way once per battle.",
+                "$text": "(Once per battle, per unit) When a friendly model with this ability is **destroyed**, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was **destroyed, unengaged**, with 3 wounds remaining.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -37109,6 +37137,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "2a4c-62d3-3a0c-5c83",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Nurgle's Gift (Aura)",
             "id": "f4bd-db13-b0e4-5e8d",
             "hidden": false,
@@ -45630,6 +45665,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "abb6-14a1-1ebf-0c36",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Leader",
             "id": "5719-1fb3-c846-6cb5",

@@ -603,18 +603,11 @@
     ],
     "sharedProfiles": [
       {
-        "name": "Warrior Strategist",
-        "id": "cb03-8115-df85-19ac",
+        "name": "Tactical Leader",
+        "id": "47ef-ade1-5c2b-5174",
         "hidden": false,
-        "typeId": "9cc3-6d83-4dd3-9b64",
-        "typeName": "Abilities",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "^^**Tactical Leader (Once per battle round, per army):**^^ When you target this unit with a ^^**core stratagem**^^, that use is -1 CP.",
-            "typeId": "9b8f-694b-e5e-b573"
-          }
-        ]
+        "targetId": "90ce-31b2-a3a9-aef6",
+        "type": "rule"
       },
       {
         "name": "Damaged: 1-4 Wounds Remaining",
@@ -7666,7 +7659,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "5089-8fcc-cad5-1f41",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -8420,7 +8413,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "850f-c3c7-e67f-34a2",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -9236,7 +9229,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "c2cb-560f-0aee-8309",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -10123,7 +10116,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "1614-b308-d510-c9e4",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"

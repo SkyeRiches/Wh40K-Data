@@ -1969,7 +1969,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "^^**Shadow Legion Tzeentch**^^ units only.\n- In your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly ^^**Shadow Legion Tzeentch**^^ units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n- Melee attacks that target this unit have -1 to **hit rolls**.",
+            "$text": "^^**Shadow Legion Tzeentch**^^ units only.\n■ In your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly ^^**Shadow Legion Tzeentch**^^ units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n■ Melee attacks that target this unit have -1 to **hit rolls**.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ],
@@ -3200,7 +3200,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "8e9d-653b-8c9a-7711",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -3847,7 +3847,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "cd79-ef9a-d87a-aada",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -12149,7 +12149,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "06d7-8648-ff76-e86c",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -18064,7 +18064,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "3164-55b9-c014-569e",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -18224,18 +18224,11 @@
             ]
           },
           {
-            "name": "One Head Looks Forward",
-            "id": "7b59-bde5-96c3-d746",
+            "name": "Tactical Leader",
+            "id": "1169-ac9a-83c8-508a",
             "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "**Tactical Leader (Once per battle round, per army):** When you target this unit with a **core stratagem**, that use is -1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
           },
           {
             "name": "One Head Looks Back (Aura)",
@@ -18759,7 +18752,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "0282-ac3d-8fd7-80c2",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -28922,7 +28915,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "81ef-d68b-0de3-aec3",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -29601,7 +29594,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "d326-a37f-71c6-600e",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -38076,7 +38069,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "772c-3443-3334-c1ad",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -38947,7 +38940,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "545f-505a-fff5-bcd5",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"

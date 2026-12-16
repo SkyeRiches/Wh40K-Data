@@ -1448,18 +1448,11 @@
         ]
       },
       {
-        "name": "War Leader",
-        "id": "f42-3984-7ed8-157",
+        "name": "Tactical Leader",
+        "id": "f24d-bc03-eaa6-74da",
         "hidden": false,
-        "typeId": "9cc3-6d83-4dd3-9b64",
-        "typeName": "Abilities",
-        "characteristics": [
-          {
-            "name": "Description",
-            "$text": "^^**Tactical Leader (Once per battle round, per army):**^^ When you target this unit with a ^^**core stratagem**^^, that use is -1 CP.",
-            "typeId": "9b8f-694b-e5e-b573"
-          }
-        ]
+        "targetId": "90ce-31b2-a3a9-aef6",
+        "type": "rule"
       },
       {
         "name": "Crisis Sunforge Shas’ui",
@@ -1959,7 +1952,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "60cb-c116-fddd-1588",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -2659,7 +2652,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "0429-ade7-6d9f-8076",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
@@ -4540,7 +4533,7 @@
         "infoLinks": [
           {
             "name": "Strategic Commander",
-            "id": "65ac-7140-2c79-f49c",
+            "id": "a358-6daa-0aac-bf01",
             "hidden": false,
             "targetId": "e0fa-3cbf-8c2d-1fb0",
             "type": "rule"
