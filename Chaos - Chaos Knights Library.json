@@ -14373,6 +14373,16 @@
         ],
         "entryLinks": [
           {
+            "name": "Warlord",
+            "id": "8903-d83a-26b7-2efc",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry"
+          },
+          {
             "name": "Crusade",
             "id": "7741-96e2-f837-4773",
             "hidden": false,
@@ -15408,6 +15418,16 @@
           }
         ],
         "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "2e3c-12a1-ce28-2ffc",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry"
+          },
           {
             "name": "Crusade",
             "id": "575a-2b6e-bfd5-f66c",
