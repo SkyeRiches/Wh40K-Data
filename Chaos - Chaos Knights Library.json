@@ -14219,6 +14219,13 @@
             "targetId": "bb67-f191-6562-acc7"
           },
           {
+            "name": "Character",
+            "id": "a31f-6d77-dbe8-4441",
+            "hidden": false,
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Vehicle",
             "id": "af06-bfbc-b068-fd86",
             "hidden": false,
@@ -14231,13 +14238,6 @@
             "hidden": false,
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Character",
-            "id": "a31f-6d77-dbe8-4441",
-            "hidden": false,
-            "primary": true,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Titanic",
@@ -15238,6 +15238,7 @@
           }
         ]
       },
+
       {
         "name": "Chaos Acastus Knight Porphyrion",
         "id": "fe77-6f85-5ddb-65bf",
@@ -15254,6 +15255,13 @@
             "targetId": "bb67-f191-6562-acc7"
           },
           {
+            "name": "Character",
+            "id": "fb77-53ab-7674-79db",
+            "hidden": false,
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Vehicle",
             "id": "bcf3-e2d3-e488-4a2c",
             "hidden": false,
@@ -15266,13 +15274,6 @@
             "hidden": false,
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Character",
-            "id": "fb77-53ab-7674-79db",
-            "hidden": false,
-            "primary": true,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Titanic",
