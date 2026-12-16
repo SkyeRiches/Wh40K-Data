@@ -14280,6 +14280,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Knight Character",
+            "id": "d498-6f30-2c10-fa88",
+            "hidden": false,
+            "primary": false,
+            "targetId": "4462-be90-ddf7-c404"
           }
         ],
         "constraints": [
@@ -15308,6 +15315,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Knight Character",
+            "id": "8617-9a03-6560-cab5",
+            "hidden": false,
+            "primary": false,
+            "targetId": "4462-be90-ddf7-c404"
           }
         ],
         "constraints": [
