@@ -13055,6 +13055,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "5b13-7436-78cc-baec",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deep Strike",
             "id": "8a23-811a-b2f8-856d",
             "hidden": false,
@@ -13141,18 +13148,11 @@
             ]
           },
           {
-            "name": "Dark Destiny",
-            "id": "c6c6-4956-b0e4-8e3c",
+            "name": "Tactical Leader",
+            "id": "7c26-024a-9b7b-63b0",
             "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Each time this model makes a Dark Pact and does not fail the resulting **leadership roll**, if the result of that roll was 7+, you gain 1CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
           },
           {
             "name": "Paragon of Hatred (Aura)",
@@ -13871,6 +13871,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "8165-493d-0fe1-e5d0",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Dark Pacts",
             "id": "1eaa-95e5-ea51-da37",
@@ -14681,6 +14688,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "5096-5e94-796d-4196",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Dark Pacts",
             "id": "65bc-4595-bea3-c744",
             "hidden": false,
@@ -15216,6 +15230,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "15f8-02e0-8c4f-832f",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "c804-b1d7-bb3-5750",
@@ -16154,6 +16175,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "b904-3c68-87b2-b616",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deep Strike",
             "id": "6b38-640-81f2-63a2",
@@ -20358,6 +20386,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "9f61-51bb-755a-302c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Dark Pacts",
             "id": "2482-e78a-30bf-78c8",
             "hidden": false,
@@ -20372,11 +20407,11 @@
             "type": "rule"
           },
           {
-            "name": "Lord of Chaos",
-            "id": "6160-6e0a-1a69-754c",
+            "name": "Tactical Leader",
+            "id": "35f8-53bf-e714-3f16",
             "hidden": false,
-            "targetId": "73e9-284e-fd62-4056",
-            "type": "profile"
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -21569,6 +21604,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "d151-e013-d7f8-45af",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Dark Pacts",
             "id": "8500-31ac-62a2-29a8",
             "hidden": false,
@@ -21583,11 +21625,11 @@
             "type": "rule"
           },
           {
-            "name": "Lord of Chaos",
-            "id": "212c-24f1-8f4-68f3",
+            "name": "Tactical Leader",
+            "id": "cf37-837d-36c3-8f08",
             "hidden": false,
-            "targetId": "73e9-284e-fd62-4056",
-            "type": "profile"
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
           },
           {
             "name": "Deep Strike",
@@ -24956,6 +24998,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "9361-c825-de1d-46f0",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Dark Pacts",
             "id": "db3-926b-d725-9966",
@@ -45171,7 +45220,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
@@ -51137,6 +51186,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "a6a8-c8fe-bc9b-f3b1",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Dark Pacts",
             "id": "93b9-4a5e-5517-b5e3",
@@ -99451,6 +99507,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "a6e7-ff7d-d1f5-837b",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Leader",
             "id": "56d6-1960-9a11-e9cf",
             "hidden": false,
@@ -99465,11 +99528,11 @@
             "type": "rule"
           },
           {
-            "name": "Lord of Chaos",
-            "id": "7487-5b8-e9a0-cbad",
+            "name": "Tactical Leader",
+            "id": "330c-e27a-2712-b72f",
             "hidden": false,
-            "targetId": "73e9-284e-fd62-4056",
-            "type": "profile"
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
           },
           {
             "name": "Dark Pacts",
@@ -111003,6 +111066,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "b8ca-60f7-f75b-9a39",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Dark Pacts",
             "id": "ce3f-2588-0e51-681b",
             "hidden": false,
@@ -117178,6 +117248,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "44b2-cac5-46c8-01d1",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Dark Pacts",
             "id": "6384-4b7d-1770-fbb6",
             "hidden": false,
@@ -117937,12 +118014,12 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "0",
+                "$text": "-1",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -120030,7 +120107,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Command phase, you can select one other HERETIC ASTARTES INFANTRY CHARACTER model from your army (excluding EPIC HEROES). Until the start of your next Command phase, the bearer gains the PSYKER keyword, and replace the bearer's datasheet abilities with the datasheet abilities of the CHARACTER you selected.",
+                    "$text": "**Heretic Astartes** Infantry model only. (Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly **Heretic Astartes Character** model: that model is **soul-linked** until the end of the battle. When this model is **destroyed**, if a friendly **soul-linked** model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was **destroyed, unengaged**, with 3 wounds remaining, and that friendly model is no longer **soul-linked**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
