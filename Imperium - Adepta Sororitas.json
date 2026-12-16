@@ -1409,7 +1409,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "^^**Tactical Leader (Once per battle round, per army):**^^ When you target this unit with a ^^**core stratagem**^^, that use is -1 CP.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -5865,6 +5865,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Acts of Faith",
             "id": "21ed-31a3-958c-23f4",
@@ -16981,6 +16988,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Acts of Faith",
             "id": "6f61-daf2-fa9f-193b",
             "hidden": false,
@@ -17108,7 +17122,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If this model is on the battlefield at the start\nof your Command phase, you can choose one of the following:\n■ Discard 1 Miracle dice and gain 1CP.\n■ Take a Leadership test for this model, if that test is passed, gain 1CP.",
+                "$text": "^^**Tactical Leader (Once per battle round, per army):**^^ When you target this unit with a ^^**core stratagem**^^, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18899,6 +18913,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Acts of Faith",
             "id": "fce-c678-3acf-585c",
@@ -33295,6 +33316,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Acts of Faith",
             "id": "fee8-4d6e-860e-0c42",
             "hidden": false,
@@ -42319,6 +42347,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Acts of Faith",
             "id": "bb70-8590-af57-4586",
