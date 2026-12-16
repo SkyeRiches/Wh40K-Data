@@ -8519,6 +8519,13 @@
             "type": "rule"
           },
           {
+            "name": "Tactical Leader",
+            "id": "59fd-11af-5fc7-d9bd",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "e9c3-700c-6cb4-6859",
             "hidden": false,
@@ -8752,13 +8759,6 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "4a76-bd06-d5cf-b239",
-            "hidden": false,
-            "targetId": "90ce-31b2-a3a9-aef6",
-            "type": "profile"
           },
           {
             "name": "Daemon Prince of Nurgle",
