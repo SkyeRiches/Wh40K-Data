@@ -14212,6 +14212,13 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Character",
+            "id": "a31f-6d77-dbe8-4441",
+            "hidden": false,
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Faction: Chaos Knights",
             "id": "d058-9569-d41d-df22",
             "hidden": false,
@@ -14231,13 +14238,6 @@
             "hidden": false,
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Character",
-            "id": "a31f-6d77-dbe8-4441",
-            "hidden": false,
-            "primary": true,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Titanic",
@@ -15238,6 +15238,7 @@
           }
         ]
       },
+
       {
         "name": "Chaos Acastus Knight Porphyrion",
         "id": "fe77-6f85-5ddb-65bf",
@@ -15246,6 +15247,13 @@
         "import": true,
         "type": "model",
         "categoryLinks": [
+          {
+            "name": "Character",
+            "id": "fb77-53ab-7674-79db",
+            "hidden": false,
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
           {
             "name": "Faction: Chaos Knights",
             "id": "8bdd-1eb2-c261-9f85",
@@ -15266,13 +15274,6 @@
             "hidden": false,
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
-          },
-          {
-            "name": "Character",
-            "id": "fb77-53ab-7674-79db",
-            "hidden": false,
-            "primary": true,
-            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Titanic",
