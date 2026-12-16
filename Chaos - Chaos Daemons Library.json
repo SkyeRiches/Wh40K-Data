@@ -1969,7 +1969,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": " This unit has **Stealth**. Each time a melee attack targets this unit, subtract 1 from the Hit roll.",
+            "$text": "^^**Shadow Legion Tzeentch**^^ units only.\n- In your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly ^^**Shadow Legion Tzeentch**^^ units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n- Melee attacks that target this unit have -1 to **hit rolls**.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ],
@@ -3199,6 +3199,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "79c1-7461-158d-a062",
             "hidden": false,
@@ -3838,6 +3845,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "6330-52f9-9a3d-a69d",
@@ -12134,6 +12148,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deep Strike",
             "id": "87d8-24ce-c0a0-db5d",
             "hidden": false,
@@ -15970,7 +15991,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this model, models in that unit have the Stealth ability.",
+                "$text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is **shrouded**:\nWhile a unit is **shrouded**, when an enemy unit is **selected to shoot**, friendly **shrouded** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18042,6 +18063,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "1a91-951c-a202-1a08",
             "hidden": false,
@@ -18204,7 +18232,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP.",
+                "$text": "**Tactical Leader (Once per battle round, per army):** When you target this unit with a **core stratagem**, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18729,6 +18757,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-7 wounds remaining",
             "id": "379a-adc1-3d63-8ba1",
@@ -28886,6 +28921,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "c355-841b-db86-85",
             "hidden": false,
@@ -29557,6 +29599,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-7 wounds remaining",
             "id": "dd7f-c765-2ba-d583",
@@ -38026,6 +38075,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "222c-e6bf-3595-68a8",
             "hidden": false,
@@ -38889,6 +38945,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "65ac-7140-2c79-f49c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-6 wounds remaining",
             "id": "43ea-6269-f23d-de47",
