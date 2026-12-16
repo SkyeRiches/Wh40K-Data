@@ -1129,7 +1129,7 @@
       {
         "name": "Harbingers of Dread",
         "id": "d71a-a59f-aafd-3723",
-        "description": "If your Army Faction is ^^**Chaos Knights^^**, each model from your army with this ability gains Dread abilities, depending which are active for your army. The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, third and fifth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to apply by rolling two D6 and applying the results rolled, from those numbered 1-6 below.\n\nAny Dread abilities that have been selected are active until the end of the battle. You cannot select the same Dread ability more than once, and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.\n\n\n**N/A - Deathly Terror (Aura)**\nWhile an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.\n\n**1 - Despair (Aura)**\nWhile an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1. This is cumulative with the Deathly Terror ability (see above).\n\n**2 - Doom**\nEach time this model makes an attack, if the target is Battle-shocked, add 1 to the Wound roll.\n\n**3 - Darkness**\nThis model has **Stealth**.\n\n**4 - Dismay (Aura)**\nIn the Battle-shock step of your opponent's Command phase, for each enemy unit that is below its Starting Strength and within 9\" of this model, that enemy unit must take a Battle-shock test.\n\n**5 - Delirium (Aura)**\nWhile an enemy unit that is Below Half-strength is within 9\" of this model, each time that model fails a Battle-shock test, it suffers D3 mortal wounds.\n\n**6 - Dominion**\nAdd 3\" to the range of this model's Aura abilities.",
+        "description": "If your Army Faction is ^^**Chaos Knights^^**, each unit from your army with this ability gains Dread abilities, depending which are active for your army. The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re‑rolling duplicate results, and applying the results rolled, from those numbered 1-6 below.\n\nAny Dread abilities that have been selected are active for your army until the end of the battle. You cannot select the same Dread ability more than once per battle.\n\n\n**N/A - Deathly Terror**\nWhile an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.\n\n**1 - Despair (Aura)**\nIn your Command phase, you can select one enemy unit within 12\" of a friendly **CHARACTER** unit with this ability. That enemy unit makes a **battle-shock roll**.\n\n**2 - Doom**\nEach time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll.\n\n**3 - Darkness**\nIn your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly **CHAOS KNIGHTS** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n\n**4 - Dismay (Aura)**\nIn the Battle-shock step of your opponent's Command phase, for each enemy unit that is below its Starting Strength and within 9\" of this model, that enemy unit must take a Battle-shock test.\n\n**5 - Delirium (Aura)**\nWhile an enemy unit is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 mortal wounds.\n\n**6 - Dominion**\nAdd 3\" to the range of this model's Aura abilities.",
         "hidden": false,
         "modifiers": [
           {
@@ -6075,6 +6075,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "f2c8-7d02-751c-e9cd",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Super-Heavy Walker",
             "id": "31a0-b1e6-1ecb-3c7c",
             "hidden": false,
@@ -7602,7 +7609,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -7645,7 +7652,7 @@
               },
               {
                 "name": "A",
-                "$text": "12",
+                "$text": "15",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -7714,7 +7721,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -7757,7 +7764,7 @@
               },
               {
                 "name": "A",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -8648,6 +8655,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "53cc-a169-76c5-0a7b",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Super-Heavy Walker",
             "id": "c023-0954-374a-0af7",
             "hidden": false,
@@ -9016,7 +9030,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit’s ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit’s: \n- BS. \n- Hit rolls and wound rolls.",
+                "$text": "This unit’s ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit’s: \n- BS and WS. \n- Hit rolls and wound rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9581,6 +9595,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "cd04-e8bf-9605-0f61",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Super-Heavy Walker",
             "id": "ca19-5a88-8a4f-9bcc",
@@ -10581,6 +10602,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "bd8c-6800-834c-2052",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Super-Heavy Walker",
             "id": "c560-9d76-7c1c-eb2c",
@@ -11609,6 +11637,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "598d-8036-39a3-b6a3",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Super-Heavy Walker",
             "id": "2cba-8848-b0b6-dda9",
             "hidden": false,
@@ -11963,7 +11998,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly ^^**War Dog^^** model is within 6\" of this model, that ^^**War Dog^^** model has the Benefit of Cover.",
+                "$text": "Friendly **WAR DOG** units within 6\" of this unit have **Feel No Pain 6+**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12805,7 +12840,7 @@
                               },
                               {
                                 "name": "S",
-                                "$text": "8",
+                                "$text": "9",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
@@ -12849,7 +12884,7 @@
                               },
                               {
                                 "name": "S",
-                                "$text": "9",
+                                "$text": "10",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
@@ -12987,7 +13022,7 @@
                               },
                               {
                                 "name": "A",
-                                "$text": "3D6",
+                                "$text": "D6+6",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
                               {
@@ -12997,12 +13032,12 @@
                               },
                               {
                                 "name": "S",
-                                "$text": "8",
+                                "$text": "10",
                                 "typeId": "2229-f494-25db-c5d3"
                               },
                               {
                                 "name": "AP",
-                                "$text": "-1",
+                                "$text": "-2",
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
@@ -13632,7 +13667,7 @@
                   {
                     "name": "Paragons of Terror",
                     "id": "d6b0-94f1-ee06-6fa3",
-                    "description": "At the start of the first battle round, after selecting one or more Dread abilities to be active for your army, you can select one additional Dread ability to be active for your army (this additional Dread ability cannot be randomly selected).",
+                    "description": "Instead of selecting Dread abilities as part of the Harbingers of Dread army rule, at the start of the first battle round, all Dread abilities are active for your army.",
                     "hidden": false
                   }
                 ]
@@ -13857,7 +13892,7 @@
                   {
                     "name": "Marked Prey",
                     "id": "012f-2864-25e8-4ff6",
-                    "description": "At the start of your Command phase, select one unit from your opponent's army. Until the start of your next Command phase, each time a ^^**War Dog^^** model from your army makes an attack that targets that enemy unit, if that unit is visible to the attacking model, that attack has the [Sustained Hits 1] ability.\n\n\n**Keywords**\nWhile using the Houndpack Lance Detachment, the following rules apply:\n\n\n- Your army must include 3 or more ^^**War Dog^^** units.\n- ^^**War Dog^^** units from your army have the ^^**Battleline^^** keyword.\n- When mustering your army, select 3 ^^**War Dog^^** units from your army. Until the end of the battle, those units have the ^^**Character^^** keyword.*\n\n\n*** Designer's Note:** *This means that the selected units can be given Enhancements and one of them can be selected as your* ^^**Warlord^^**.",
+                    "description": "In your Command phase, select up to one enemy unit. That enemy unit is **marked prey** until the end of the turn:\nWhen a friendly **WAR DOGS** unit is **selected to attack**, that unit’s attacks that target a marked prey unit have:\n**[LETHAL HITS]**.\nOr: **[SUSTAINED HITS 1]**.\n\n\n**Keywords**\nWhile using the Houndpack Lance Detachment, the following rules apply:\n\n\n- Your army must include 3 or more ^^**War Dog^^** units.\n- ^^**War Dog^^** units from your army have the ^^**Battleline^^** keyword.\n- When mustering your army, select 3 ^^**War Dog^^** units from your army. Until the end of the battle, those units have the ^^**Character^^** keyword and the **Strategic Commander army rule**.\n\n\n*** Designer's Note:** *This means that the selected units can be given Enhancements and one of them can be selected as your* ^^**Warlord^^**.",
                     "hidden": false
                   }
                 ]
@@ -14015,7 +14050,7 @@
                   {
                     "name": "Masters of the Pack",
                     "id": "a9a1-45c1-9b4a-e8db",
-                    "description": "If a ^^**Titanic Chaos Knights^^** unit from your army has an Aura ability that affects friendly ^^**War Dog^^** units, while two or more friendly ^^**War Dog^^** models are within range of that ^^**Titanic Chaos Knights^^** unit’s Aura ability, that ^^**Titanic Chaos Knights^^** unit is affected by that Aura ability as well.",
+                    "description": "If a ^^**Titanic Chaos Knights^^** unit from your army has an Aura ability that affects friendly ^^**War Dog^^** units, while one or more friendly ^^**War Dog^^** models are within range of that ^^**Titanic Chaos Knights^^** unit’s Aura ability, that ^^**Titanic Chaos Knights^^** unit is affected by that Aura ability as well.",
                     "hidden": false
                   }
                 ]
@@ -14087,7 +14122,7 @@
                   {
                     "name": "Annihilate the Unworthy",
                     "id": "eedb-a369-c603-9634",
-                    "description": "Friendly **KNIGHT TYRANT** units’ attacks that target a **battle-shocked** unit have +1 to the **hit roll**.",
+                    "description": "Friendly **KNIGHT TYRANT** units’ attacks that target a unit **below starting strength** have +1 to the **hit roll**.",
                     "hidden": false
                   }
                 ]
@@ -14159,7 +14194,7 @@
                   {
                     "name": "Scenting Fear",
                     "id": "c163-864f-9e86-7862",
-                    "description": "(Once per battle round, per army) In your Shooting phase, you can select one **visible** enemy unit within 12\" of a friendly **WAR DOG** unit. That enemy unit has +6\" **detection range**.\nThis detachment has the WAR DOGS tag and cannot be taken with another WAR DOGS detachment.",
+                    "description": "Friendly **WAR DOG** units have the following ability:\n**Scenting Fear**:In your Shooting phase, you can select one **visible** enemy unit within 24\" of this unit. That unit is **scented**:\nWhile a unit is **scented**, that unit has +3\" **detection range**.",
                     "hidden": false
                   }
                 ]
@@ -14196,6 +14231,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Character",
+            "id": "a31f-6d77-dbe8-4441",
+            "hidden": false,
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
           },
           {
             "name": "Titanic",
@@ -14334,6 +14376,20 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "A Class Of Their Own",
+            "id": "4c69-252a-1134-4b08",
+            "hidden": false,
+            "targetId": "860e-d66d-a685-4af3",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "506e-f2a7-8c08-6006",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "4ef1-9977-116f-d4b8",
@@ -15205,6 +15261,13 @@
             "targetId": "6dda-e157-334d-e93a"
           },
           {
+            "name": "Character",
+            "id": "fb77-53ab-7674-79db",
+            "hidden": false,
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Titanic",
             "id": "7a1c-73c1-4dd7-710a",
             "hidden": false,
@@ -15341,6 +15404,20 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "A Class Of Their Own",
+            "id": "258d-7595-294b-caed",
+            "hidden": false,
+            "targetId": "860e-d66d-a685-4af3",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5394-26d1-0e6e-0756",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-10 wounds remaining",
             "id": "91e6-5be1-c93-f189",
@@ -16474,6 +16551,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "915c-271d-d8c1-3373",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Damaged: 1-10 wounds remaining",
             "id": "fddc-6260-698f-40e",
             "hidden": false,
@@ -17294,6 +17378,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "9af9-979e-50b4-311c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "bcce-9f90-f744-80e0",
             "hidden": false,
@@ -17729,6 +17820,13 @@
                     "hidden": false,
                     "targetId": "cf93-ad4d-2f08-a79d",
                     "type": "rule"
+                  },
+                  {
+                    "name": "Ignores Cover",
+                    "id": "4ac5-bd79-3081-6ae9",
+                    "hidden": false,
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule"
                   }
                 ],
                 "profiles": [
@@ -17771,7 +17869,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Twin-linked",
+                        "$text": "Twin-linked, Ignores Cover",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -17866,7 +17964,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -17909,7 +18007,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "12",
+                        "$text": "15",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -18156,6 +18254,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "db24-5257-5153-7c48",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "814c-54a0-9ed8-6cb1",
@@ -18623,7 +18728,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "2D6",
+                        "$text": "D6+6",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -18633,12 +18738,12 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-1",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -18743,7 +18848,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -18786,7 +18891,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "12",
+                        "$text": "15",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -19187,6 +19292,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "4bf5-9843-c815-549c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-10 wounds remaining",
             "id": "fc4f-3207-7c3d-932c",
@@ -20237,6 +20349,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "cc07-814a-97a0-d5a1",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-9 wounds remaining",
             "id": "6434-33e1-93a1-8fd8",
@@ -21452,6 +21571,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "8e78-2405-c5da-bb5c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-9 wounds remaining",
             "id": "9fb-5f3d-ddb5-2723",
@@ -23979,6 +24105,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "5009-8158-da24-de66",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Super-Heavy Walker",
             "id": "d8a4-595d-9e4d-de38",
             "hidden": false,
@@ -24460,7 +24593,7 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-1",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -24574,7 +24707,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -24628,7 +24761,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "ab33-d393-96ce-ccba"
                       },
                       {
@@ -24736,7 +24869,7 @@
                     "characteristics": [
                       {
                         "name": "Range",
-                        "$text": "36\"",
+                        "$text": "18\"",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
@@ -24751,7 +24884,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -24949,7 +25082,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time you roll dice to randomly select which Dread abilities are active for your army, if the bearer is on the battlefield, you can re-roll one or both results rolled.",
+                    "$text": "CHAOS KNIGHTS model only. While an enemy unit is within 9\" of this unit, that enemy unit has -1 Ld.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -28073,7 +28206,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Command phase, select one Dread ability to be active for the bearer until the start of your next Command phase, in addition to the Dread abilities active for your army.",
+                    "$text": "While a friendly **WAR DOG** unit is within 9\" of this unit, that unit's attacks can re-roll **wound rolls** of 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
