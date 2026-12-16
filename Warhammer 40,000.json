@@ -3607,6 +3607,20 @@
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
+      },
+      {
+        "name": "Tactical Leader",
+        "id": "90ce-31b2-a3a9-aef6",
+        "hidden": false,
+        "typeId": "",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "Once per battle round, when you target this unit with a **core stratagem**, that use is -1 CP.",
+            "typeId": "9b8f-694b-e5e-b573"
+          }
+        ]
       }
     ],
     "sharedRules": [
@@ -4162,12 +4176,6 @@
         "name": "Strategic Commander",
         "id": "e0fa-3cbf-8c2d-1fb0",
         "description": "At the start of the battle round, if a model with this ability is your ^^**WARLORD**^^, gain 1CP.",
-        "hidden": false
-      },
-      {
-        "name": "Tactical Leader",
-        "id": "90ce-31b2-a3a9-aef6",
-        "description": "Once per battle round, when you target this unit with a **core stratagem**, that use is -1 CP.",
         "hidden": false
       }
     ],

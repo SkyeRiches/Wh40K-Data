@@ -8758,7 +8758,7 @@
             "id": "4a76-bd06-d5cf-b239",
             "hidden": false,
             "targetId": "90ce-31b2-a3a9-aef6",
-            "typeName": "Abilities"
+            "type": "profile"
           },
           {
             "name": "Daemon Prince of Nurgle",
