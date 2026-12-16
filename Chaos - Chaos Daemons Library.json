@@ -1969,7 +1969,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "^^**Shadow Legion Tzeentch**^^ units only.\n- In your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly ^^**Shadow Legion Tzeentch**^^ units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n- Melee attacks that target this unit have -1 to **hit rolls**.",
+            "$text": "^^**Shadow Legion Tzeentch**^^ units only.\n■ In your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly ^^**Shadow Legion Tzeentch**^^ units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n■ Melee attacks that target this unit have -1 to **hit rolls**.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ],

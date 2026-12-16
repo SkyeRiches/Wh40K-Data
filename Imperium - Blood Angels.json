@@ -3983,6 +3983,13 @@
                 "hidden": false,
                 "targetId": "5238-5ad4-52f7-6eb4",
                 "type": "rule"
+              },
+              {
+                "name": "Hazardous",
+                "id": "fcfd-f5fd-6bb3-4db6",
+                "hidden": false,
+                "targetId": "48fc-15aa-b307-9443",
+                "type": "rule"
               }
             ],
             "profiles": [
@@ -4069,7 +4076,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Assault, Close-quarters",
+                    "$text": "Assault, Close-quarters, Hazardous",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
                 ]
@@ -22049,6 +22056,13 @@
                         "hidden": false,
                         "targetId": "cf93-ad4d-2f08-a79d",
                         "type": "rule"
+                      },
+                      {
+                        "name": "Rapid Fire",
+                        "id": "e765-297d-d091-d80c",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
                       }
                     ],
                     "profiles": [
@@ -22091,7 +22105,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Sustained Hits 1, Twin-linked",
+                            "$text": "Sustained Hits 1, Twin-linked, Rapid Fire 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
