@@ -424,7 +424,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Friendly **ARMIGER** units within 6\" of this unit have **Feel No Pain 6+**.",
+            "$text": "Friendly **ARMIGER** units within 6\" of this unit have Feel No Pain 6+.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -15051,7 +15051,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Twin-linked",
+                        "$text": "Twin-linked, Ignores Cover",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
