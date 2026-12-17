@@ -12993,13 +12993,6 @@
                         ],
                         "infoLinks": [
                           {
-                            "name": "Ignores Cover",
-                            "id": "21ae-587f-331e-dc4b",
-                            "hidden": false,
-                            "targetId": "4640-43e7-30b-215a",
-                            "type": "rule"
-                          },
-                          {
                             "name": "Torrent",
                             "id": "fa47-5b45-c66c-020d",
                             "hidden": false,
@@ -13047,7 +13040,7 @@
                               },
                               {
                                 "name": "Keywords",
-                                "$text": "Ignores Cover, Torrent",
+                                "$text": "Torrent",
                                 "typeId": "7f1b-8591-2fcf-d01c"
                               }
                             ]
@@ -14229,7 +14222,7 @@
             "name": "Vehicle",
             "id": "af06-bfbc-b068-fd86",
             "hidden": false,
-            "primary": true,
+            "primary": false,
             "targetId": "dbd4-63-af05-998"
           },
           {
@@ -15275,7 +15268,7 @@
             "name": "Vehicle",
             "id": "bcf3-e2d3-e488-4a2c",
             "hidden": false,
-            "primary": true,
+            "primary": false,
             "targetId": "dbd4-63-af05-998"
           },
           {
@@ -18734,13 +18727,6 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Ignores Cover",
-                    "id": "12bd-65ea-e9da-e23b",
-                    "hidden": false,
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule"
-                  },
-                  {
                     "name": "Torrent",
                     "id": "5e65-6320-5c66-c3bf",
                     "hidden": false,
@@ -18788,7 +18774,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Ignores Cover, Torrent",
+                        "$text": "Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -24584,13 +24570,6 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Ignores Cover",
-                    "id": "9822-22a1-dbf9-af72",
-                    "hidden": false,
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule"
-                  },
-                  {
                     "name": "Torrent",
                     "id": "5052-6ce8-bf4b-c7aa",
                     "hidden": false,
@@ -24638,7 +24617,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Ignores Cover, Torrent",
+                        "$text": "Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]

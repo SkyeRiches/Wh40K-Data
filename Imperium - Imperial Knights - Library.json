@@ -352,7 +352,7 @@
       {
         "name": "Code Chivalric",
         "id": "cbd-943-bc7b-20ec",
-        "description": "If your Army Faction is **^^Imperial Knights^^**, at the end of the Read Mission Objectives step, you must determine your army's Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part.\n\nTo determine your army's Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army's Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 2CP, or 3CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
+        "description": "If your Army Faction is **^^Imperial Knights^^**, at the end of the Read Mission Objectives step, you must determine your army's Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part.\n\nTo determine your army's Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army's Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
         "modifiers": [
           {
             "field": "hidden",
@@ -424,7 +424,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "While a friendly **^^Armiger^^** model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack.",
+            "$text": "Friendly **ARMIGER** units within 6\" of this unit have **Feel No Pain 6+**.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -641,6 +641,20 @@
             ],
             "infoLinks": [
               {
+                "name": "Tactical Leader",
+                "id": "5fef-2f60-76ac-9f4a",
+                "hidden": false,
+                "targetId": "90ce-31b2-a3a9-aef6",
+                "type": "rule"
+              },
+              {
+                "name": "Strategic Commander",
+                "id": "7910-c23d-40ee-3f00",
+                "hidden": false,
+                "targetId": "e0fa-3cbf-8c2d-1fb0",
+                "type": "rule"
+              },
+              {
                 "name": "Deadly Demise",
                 "id": "f67c-420d-72b9-e27d",
                 "targetId": "b68a-5ded-65ac-98c",
@@ -751,20 +765,6 @@
                   {
                     "name": "Description",
                     "$text": "Once per battle, at the start of any phase, you can select one friendly **^^Imperium^^** unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
-                    "typeId": "9b8f-694b-e5e-b573"
-                  }
-                ]
-              },
-              {
-                "name": "Legendary Freeblade",
-                "id": "b927-9dc2-5b23-19dd",
-                "hidden": false,
-                "typeId": "9cc3-6d83-4dd3-9b64",
-                "typeName": "Abilities",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "$text": "Once per turn, when you target this model with a stratagem, you may reduce the CP cost of that use of that stratagem by 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -1187,7 +1187,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **^^Transport^^** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed.",
+                    "$text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed **^^Transport^^** and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefied until Sir Hekhtur is also destroyed.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -3363,6 +3363,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "53fa-9e69-917f-a16c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "8088-910c-2d7b-5825",
             "targetId": "b68a-5ded-65ac-98c",
@@ -4193,6 +4200,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "2490-7d37-8866-9400",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "64e9-5ed7-cfe4-ec4b",
             "targetId": "b68a-5ded-65ac-98c",
@@ -4855,6 +4869,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "002a-7dc9-015d-a4f9",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "f3e9-cde7-a00f-75df",
@@ -5819,6 +5840,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "5d49-58a7-6737-4ecb",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "3ae5-3bd7-3026-bfc2",
             "targetId": "b68a-5ded-65ac-98c",
@@ -6550,6 +6578,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "ddaf-c9bb-d890-2965",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "3d17-6f6c-5b03-4262",
@@ -7538,6 +7573,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "efe6-2626-41c7-3b8c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "a8e1-58c-cd37-6695",
             "targetId": "b68a-5ded-65ac-98c",
@@ -8517,6 +8559,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "5ba3-54aa-7b22-067a",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "ea47-9a4d-8438-d644",
             "targetId": "b68a-5ded-65ac-98c",
@@ -9108,7 +9157,7 @@
                     "characteristics": [
                       {
                         "name": "Range",
-                        "$text": "48\"",
+                        "$text": "36\"",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
@@ -9123,7 +9172,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "9",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -9152,7 +9201,7 @@
                     "characteristics": [
                       {
                         "name": "Range",
-                        "$text": "48\"",
+                        "$text": "36\"",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
@@ -9167,7 +9216,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -9510,6 +9559,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "d7f9-d63e-4252-4a67",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "ca96-fbd1-b224-a457",
@@ -10068,13 +10124,6 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Ignores Cover",
-                    "id": "b0ac-f23-d1c6-6d23",
-                    "hidden": false,
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule"
-                  },
-                  {
                     "name": "Torrent",
                     "id": "e65b-3beb-fa9b-bb7b",
                     "hidden": false,
@@ -10097,7 +10146,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "3D6",
+                        "$text": "D6+6",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -10107,12 +10156,12 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-1",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -10122,7 +10171,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Ignores Cover, Torrent",
+                        "$text": "Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -11201,9 +11250,15 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Character",
+            "id": "db95-5535-9f14-ccf2",
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Vehicle",
             "id": "abbb-419c-deee-547f",
-            "primary": true,
+            "primary": false,
             "targetId": "dbd4-63-af05-998"
           },
           {
@@ -11338,6 +11393,14 @@
         ],
         "entryLinks": [
           {
+            "name": "Warlord",
+            "id": "5bab-2d26-d1a5-1130",
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "ad65-d3cb-c677-7cb3",
+            "type": "selectionEntry"
+          },
+          {
             "name": "Crusade",
             "id": "8fc0-ad37-802d-a128",
             "hidden": false,
@@ -11348,6 +11411,20 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "e503-ac48-562d-a4c9",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
+            "name": "A Class Of Their Own",
+            "id": "1dc3-c55b-ca95-8a26",
+            "hidden": false,
+            "targetId": "860e-d66d-a685-4af3",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "397c-1b7e-ffb0-ed6b",
@@ -12119,9 +12196,15 @@
         "type": "model",
         "categoryLinks": [
           {
+            "name": "Character",
+            "id": "c3fc-b557-d7e5-7a16",
+            "primary": true,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Vehicle",
             "id": "1a2b-42b8-2132-5324",
-            "primary": true,
+            "primary": false,
             "targetId": "dbd4-63-af05-998"
           },
           {
@@ -12256,6 +12339,16 @@
         ],
         "entryLinks": [
           {
+            "name": "Warlord",
+            "id": "0bbf-cebe-ce99-4cab",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "3bee-8c85-68f7-e54b",
+            "type": "selectionEntry"
+          },
+          {
             "name": "Crusade",
             "id": "e7da-661a-fc12-2bd6",
             "hidden": false,
@@ -12266,7 +12359,7 @@
           }
         ],
         "infoGroups": [
-          {
+                    {
             "name": "Bastion of Firepower",
             "id": "7fb8-ae75-1c6d-4834",
             "hidden": false,
@@ -12298,6 +12391,20 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "f963-309a-80ad-d416",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
+            "name": "A Class Of Their Own",
+            "id": "2e8c-3fb5-7693-ac7d",
+            "hidden": false,
+            "targetId": "860e-d66d-a685-4af3",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "2544-d9d6-2798-d15c",
@@ -13614,6 +13721,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "ebbf-d7c4-d18c-7ac5",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "f05d-bff1-f555-ddc",
             "hidden": false,
@@ -14444,6 +14558,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "2efd-3282-4871-01ec",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "4af7-1e97-c7a4-bcb5",
             "hidden": false,
@@ -14876,6 +14997,13 @@
                 ],
                 "infoLinks": [
                   {
+                    "name": "Ignores Cover",
+                    "id": "6d0e-7fda-d2d3-ee84",
+                    "hidden": false,
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule"
+                  },
+                  {
                     "name": "Twin-linked",
                     "id": "3ca3-fd3c-9a4-bf0f",
                     "hidden": false,
@@ -15004,7 +15132,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -15048,7 +15176,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "12",
+                        "$text": "15",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -15314,6 +15442,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "1db9-277e-b667-9b59",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-10 Wounds Remaining",
             "id": "1840-a13c-fbd7-33ab",
@@ -15876,13 +16011,6 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Ignores Cover",
-                    "id": "753d-4967-a629-b44",
-                    "hidden": false,
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule"
-                  },
-                  {
                     "name": "Torrent",
                     "id": "3bf-472-4c59-1eca",
                     "hidden": false,
@@ -15905,7 +16033,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "2D6",
+                        "$text": "D6+6",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -15915,12 +16043,12 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-1",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -15930,7 +16058,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Torrent, Ignores Cover",
+                        "$text": "Torrent",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -16011,7 +16139,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -16055,7 +16183,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "12",
+                        "$text": "15",
                         "typeId": "2337-daa1-6682-b110"
                       },
                       {
@@ -16146,7 +16274,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16190,7 +16318,7 @@
               },
               {
                 "name": "A",
-                "$text": "12",
+                "$text": "15",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16251,7 +16379,7 @@
               },
               {
                 "name": "A",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16295,7 +16423,7 @@
               },
               {
                 "name": "A",
-                "$text": "8",
+                "$text": "10",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -16531,6 +16659,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "173c-e73f-9ada-bc9d",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Code Chivalric",
             "id": "c1b6-4e4a-b86f-eb06",
@@ -17591,6 +17726,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "6280-2ba4-02ff-9755",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "c25b-1c86-b361-28b2",
             "hidden": false,
@@ -18598,6 +18740,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "0832-da1e-8e17-9200",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deadly Demise",
             "id": "7760-88-4b39-5805",
@@ -21586,6 +21735,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "7bf4-9f95-6060-6a3c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "a3db-c594-f43a-d698",
             "targetId": "b68a-5ded-65ac-98c",
@@ -22343,7 +22499,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "8",
+                        "$text": "9",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -22387,7 +22543,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
