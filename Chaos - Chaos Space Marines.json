@@ -13055,6 +13055,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Tactical Leader",
+            "id": "7c26-024a-9b7b-63b0",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
             "name": "Strategic Commander",
             "id": "5b13-7436-78cc-baec",
             "hidden": false,
@@ -13146,13 +13153,6 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
-          },
-          {
-            "name": "Tactical Leader",
-            "id": "7c26-024a-9b7b-63b0",
-            "hidden": false,
-            "targetId": "90ce-31b2-a3a9-aef6",
-            "type": "rule"
           },
           {
             "name": "Paragon of Hatred (Aura)",
