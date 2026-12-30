@@ -5787,7 +5787,7 @@
       {
         "name": "Cult Ambush",
         "id": "8f27-1d49-40ef-b041",
-        "description": "If your Army Faction is **GENESTEALER CULTS**, you start the battle with a number of Resurgence points, depending on the battle size, as shown below.\n\n- Incursion: 6 Resurgence points\n- Strike Force: 10 Resurgence points\n- Onslaught: 14 Resurgence points\n\nEach time a unit from your army is destroyed, if every model (excluding\n**CHARACTER** models) in that unit has this ability you can spend the relevant number of Resurgence points shown below based on that unit's Starting Strength (not including attached **CHARACTER** models).\n\n**---Aberrants---**\n5 models = 4 Resurgence Points\n10 models = 8 Resurgence Points\n\n**---Acolyte Hybrids with Autopistols, Acolyte Hybrids with Hand Flamers, Hybrid Metamorphs---**\n5 models = 2 Resurgence Points\n10 models = 4 Resurgence Points\n\n**---Atalan Jackals---**\n5 models = 2 Resurgence Points\n10 models = 6 Resurgence Points\n\n**---Neophyte Hybrids---**\n10 models = 3 Resurgence Points\n20 models = 6 Resurgence Points\n\n**---Purestrain Genestealers---**\n5 models = 2 Resurgence Points\n10 models = 6 Resurgence Points\n\nIf you do:\n- Add a new unit to your army identical to your destroyed unit (excluding **CHARACTER** models), in Cult Ambush, at its Starting Strength, with all of its wounds remaining and any **[ONE SHOT]** weapons those models are equipped with considered as not having been shot.\n- Place one Cult Ambush marker (see below) anywhere on the battlefield that is more than 8\" horizontally away from all enemy units (if this is not possible, no marker is placed).\n\n**UNITS IN CULT AMBUSH**\nCult Ambush is a type of Strategic Reserves. Units in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem, but can be set up on the battlefield using a Cult Ambush marker as described below, or by following the rules for Strategic Reserves in a subsequent turn. Units in Cult Ambush are not automically destroyed at the end of the third battle round.\n\n**CULT AMBUSH MARKERS**\nUse a circular 32mm diameter marker for Cult Ambush markers. If an enemy model (excluding **AIRCRAFT**) ends any kind of move within 8\" of a Cult Ambush marker you placed, that Cult Ambush marker is removed from the battlefield. At the end of your opponent’s next Movement phase, for each of your Cult Ambush markers still on the battlefield, you can select one unit from your army that is in Cult Ambush to make an **ingress move**. For that **ingress move**, set that unit up with at least one model in that unit in base contact with that Cult Ambush marker and all other models placed wholly within 3\" of that Cult Ambush marker (that Cult Ambush marker is then removed from the battlefield). Units in Cult Ambush can make an **ingress move** in the first battle round using this rule.",
+        "description": "If your Army Faction is **GENESTEALER CULTS**, you start the battle with a number of Resurgence points, depending on the battle size, as shown below.\n\n- Incursion: 6 Resurgence points\n- Strike Force: 10 Resurgence points\n- Onslaught: 14 Resurgence points\n\nEach time a unit from your army is destroyed, if every model (excluding\n**CHARACTER** models) in that unit has this ability you can spend the relevant number of Resurgence points shown below based on that unit's Starting Strength (not including attached **CHARACTER** models).\n\n**---Aberrants---**\n5 models = 3 Resurgence Points\n10 models = 6 Resurgence Points\n\n**---Acolyte Hybrids with Autopistols, Acolyte Hybrids with Hand Flamers, Hybrid Metamorphs---**\n5 models = 2 Resurgence Points\n10 models = 3 Resurgence Points\n\n**---Atalan Jackals---**\n5 models = 2 Resurgence Points\n9 models = 5 Resurgence points\n10 models = 5 Resurgence Points\n\n**---Neophyte Hybrids---**\n10 models = 2 Resurgence Points\n20 models = 5 Resurgence Points\n\n**---Purestrain Genestealers---**\n5 models = 2 Resurgence Points\n10 models = 5 Resurgence Points\n\nIf you do:\n- Add a new unit to your army identical to your destroyed unit (excluding **CHARACTER** models), in Cult Ambush, at its Starting Strength, with all of its wounds remaining and any **[ONE SHOT]** weapons those models are equipped with considered as not having been shot.\n- Place one Cult Ambush marker (see below) anywhere on the battlefield that is more than 8\" horizontally away from all enemy units (if this is not possible, no marker is placed).\n\n**UNITS IN CULT AMBUSH**\nCult Ambush is a type of Strategic Reserves. Units in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem, but can be set up on the battlefield using a Cult Ambush marker as described below, or by following the rules for Strategic Reserves in a subsequent turn (including in your first turn). Units in Cult Ambush are not automically destroyed at the end of the third battle round.\n\n**CULT AMBUSH MARKERS**\nUse a circular 32mm diameter marker for Cult Ambush markers. If an enemy model (excluding **AIRCRAFT**) ends any kind of move within 8\" of a Cult Ambush marker you placed, that Cult Ambush marker is removed from the battlefield. At the end of your opponent’s next Movement phase, for each of your Cult Ambush markers still on the battlefield, you can select one unit from your army that is in Cult Ambush to make an **ingress move**. For that **ingress move**, set that unit up with at least one model in that unit in base contact with that Cult Ambush marker and all other models placed wholly within 3\" of that Cult Ambush marker (that Cult Ambush marker is then removed from the battlefield). Units in Cult Ambush can make an **ingress move** in the first battle round using this rule.",
         "hidden": false,
         "modifiers": [
           {
@@ -7662,6 +7662,15 @@
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
                     "typeName": "Melee Weapons",
+                    "infoLinks": [
+                      {
+                        "name": "Lance",
+                        "id": "0e1d-841b-5522-1eac",
+                        "hidden": false,
+                        "targetId": "2ebc-abdf-8129-6c57",
+                        "type": "rule"
+                      }
+                    ],
                     "characteristics": [
                       {
                         "name": "Range",
@@ -7690,12 +7699,12 @@
                       },
                       {
                         "name": "D",
-                        "$text": "D6+1",
+                        "$text": "D3+3",
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
                         "name": "Keywords",
-                        "$text": "",
+                        "$text": "Lance",
                         "typeId": "893f-9000-ccf7-648e"
                       }
                     ]
@@ -8252,7 +8261,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "in your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly **^^Genestealer Cults^^** unit makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.",
+                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit targeted by one or more ranged weapons this model has. Until the end of the turn, each time a friendly **GENESTEALER CULTS** unit makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -8767,7 +8776,7 @@
                                 "characteristics": [
                                   {
                                     "name": "Description",
-                                    "$text": "The bearer’s ranged weapons have a Ballistic Skill characteristic of 3+.",
+                                    "$text": "The bearer’s ranged weapons have a Ballistic Skill characteristic of 3+. In your Shooting phase, when this unit is **selected to shoot**, select up to one enemy unit within 24\" of this unit. That enemy unit has +6\" **detection range** until this unit has shot.",
                                     "typeId": "9b8f-694b-e5e-b573"
                                   }
                                 ]
@@ -8799,7 +8808,7 @@
                                 "characteristics": [
                                   {
                                     "name": "Description",
-                                    "$text": "Each time the bearer’s unit has shot, select one enemy unit that was hit by one or more attacks made by the bearer this phase. Until the end of the phase, each time a friendly GENESTEALER CULTS model makes an attack against that unit, that attack has the [IGNORES COVER] ability.",
+                                    "$text": "In your Shooting phase, after this unit has shot, select one enemy unit targeted by one or more ranged weapons this model has. Until the end of the phase, each time a friendly **GENESTEALER CULTS** model makes an attack against that unit, that attack has the **[IGNORES COVER]** ability.",
                                     "typeId": "9b8f-694b-e5e-b573"
                                   }
                                 ]
@@ -16254,7 +16263,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an enemy unit (excluding MONSTER and VEHICLES) that is within Engagement Range of this model Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
+                "$text": "Grinding Line-breaker (Once per phase, per unit): You can target this unit with the **Crushing Impact stratagem**, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -25644,6 +25653,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Tactical Leader",
+            "id": "37f5-218c-7c4a-6be6",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
             "name": "Deep Strike",
             "id": "b300-38d6-58de-3029",
             "hidden": false,
@@ -26016,20 +26032,6 @@
             ]
           },
           {
-            "name": "Battlefield Analysis",
-            "id": "968c-f493-12fa-f01e",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Cult Infiltration",
             "id": "7d54-f68a-b935-acd3",
             "hidden": false,
@@ -26355,6 +26357,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "4324-5fe6-58d5-b78d",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deep Strike",
             "id": "ccee-1044-9445-7316",
@@ -26926,7 +26935,7 @@
                       },
                       {
                         "name": "D",
-                        "$text": "2",
+                        "$text": "3",
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
@@ -27164,6 +27173,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "2945-1e8f-4edc-4994",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Deep Strike",
             "id": "23cb-6334-51e-7c13",
@@ -27677,7 +27693,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, each time a model in that unit makes an attack, you can add 1 to the Hit roll.",
+                "$text": "While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -32150,13 +32166,13 @@
         "type": "model",
         "associations": [
           {
-            "name": "Supporting",
+            "name": "Leading",
             "id": "65d0-61b5-5cfd-714b",
             "action": "group",
             "childId": "unit",
             "childName": "unit",
             "includeChildSelections": true,
-            "label": "Supported by",
+            "label": "Leader",
             "max": 1,
             "min": 0,
             "scope": "force",
@@ -32243,11 +32259,11 @@
             "targetId": "2c56-6d8a-3aca-5441"
           },
           {
-            "name": "Support",
+            "name": "Leader",
             "id": "948f-70d0-ae7f-41d0",
             "hidden": false,
             "primary": false,
-            "targetId": "7dcd-7f61-69a7-0294"
+            "targetId": "1556-9b56-fba6-4370"
           }
         ],
         "constraints": [
@@ -34090,6 +34106,15 @@
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
                         "typeName": "Melee Weapons",
+                        "infoLinks": [
+                          {
+                            "name": "Anti",
+                            "id": "8b27-bdbc-74db-302f",
+                            "hidden": false,
+                            "targetId": "4111-82e3-9444-e942",
+                            "type": "rule"
+                          }
+                        ],
                         "characteristics": [
                           {
                             "name": "Range",
@@ -34098,7 +34123,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "2",
+                            "$text": "3",
                             "typeId": "2337-daa1-6682-b110"
                           },
                           {
@@ -34123,7 +34148,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-Vehicle 4+",
+                            "$text": "Anti-Monster/Vehicle 4+",
                             "typeId": "893f-9000-ccf7-648e"
                           }
                         ]
@@ -34392,6 +34417,15 @@
                             "hidden": false,
                             "typeId": "8a40-4aaa-c780-9046",
                             "typeName": "Melee Weapons",
+                            "infoLinks": [
+                              {
+                                "name": "Anti",
+                                "id": "b453-1f87-5d17-209e",
+                                "hidden": false,
+                                "targetId": "4111-82e3-9444-e942",
+                                "type": "rule"
+                              }
+                            ],
                             "characteristics": [
                               {
                                 "name": "Range",
@@ -34425,7 +34459,7 @@
                               },
                               {
                                 "name": "Keywords",
-                                "$text": "",
+                                "$text": "Anti-Monster/Vehicle 4+",
                                 "typeId": "893f-9000-ccf7-648e"
                               }
                             ]
@@ -34446,6 +34480,15 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Lance",
+            "id": "0ed8-7f01-503b-9df6",
+            "hidden": false,
+            "targetId": "2ebc-abdf-8129-6c57",
+            "type": "rule"
+          }
+        ],
         "profiles": [
           {
             "name": "Aberrant weapons",
@@ -34461,7 +34504,7 @@
               },
               {
                 "name": "A",
-                "$text": "3",
+                "$text": "4",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -34486,7 +34529,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "",
+                "$text": "Lance",
                 "typeId": "893f-9000-ccf7-648e"
               }
             ]
@@ -37614,7 +37657,7 @@
               },
               {
                 "name": "S",
-                "$text": "4",
+                "$text": "6",
                 "typeId": "ab33-d393-96ce-ccba"
               },
               {
