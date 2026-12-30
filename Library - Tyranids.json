@@ -25230,7 +25230,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**PATRIARCH** model only. This unit’s attacks can re‑roll **wound rolls** of 1.",
+                        "$text": "**PATRIARCH** model only. This unit’s attacks can:\n- Re‑roll **hit rolls** of 1.\n- Re‑roll **wound rolls** of 1.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -30526,7 +30526,7 @@
               {
                 "name": "Hypermorphic Fury",
                 "id": "0a4d-88d1-161e-213b",
-                "description": "Add 1 to Charge rolls made for **^^Aberrants^^**, **^^Biophagus^^** and **^^Purestrain Genestealers^^** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by the models in that unit.",
+                "description": "Add 1 to Charge rolls made for **^^Aberrants^^**, **^^Biophagus^^** and **^^Purestrain Genestealers^^** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, that unit’s melee attacks have **[SUSTAINED HITS 1]**",
                 "hidden": false
               }
             ]
