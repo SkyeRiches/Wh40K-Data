@@ -15886,6 +15886,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "530e-2839-6d40-a746",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Assigned Agents",
             "id": "8f32-427e-2c83-89d8",
             "hidden": false,
@@ -16538,6 +16545,20 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "ef5b-f3a5-2098-fe38",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "6c3e-dd12-ab53-9305",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
             "name": "Assigned Agents",
             "id": "f1c5-64a2-4d54-9276",
             "hidden": false,
@@ -16694,20 +16715,6 @@
               {
                 "name": "Description",
                 "$text": "While this model is leading a unit, models in that unit have a 6+ invulnerable save, and 4+ invulnerable save against Psychic Attacks and attacks made by DAEMON models.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Spy Network",
-            "id": "19cd-fd4e-a442-e532",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you also gain 1CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17257,6 +17264,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "ee72-9807-9f19-1d7e",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Assigned Agents",
             "id": "e19f-bf10-49a6-ce48",
@@ -18444,6 +18458,20 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "6542-903a-3132-d1e1",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
+            "name": "Tactical Leader",
+            "id": "167b-e764-f609-a838",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
             "name": "Assigned Agents",
             "id": "ad79-2dda-f83b-42b9",
             "hidden": false,
@@ -18463,13 +18491,6 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
-          },
-          {
-            "name": "Power of the Rosette",
-            "id": "e20-46fe-896a-6a6f",
-            "hidden": false,
-            "targetId": "45a6-4631-f66e-3ca2",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -56951,6 +56972,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "9571-02a4-7b5c-208c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Leader",
             "id": "fd46-c438-bc82-f757",
             "hidden": false,
@@ -57442,6 +57470,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Captain",
+            "id": "d840-ce19-72f0-e6c2",
+            "hidden": false,
+            "primary": false,
+            "targetId": "2d7f-1892-2fd0-e29c"
           }
         ],
         "constraints": [
@@ -57536,6 +57571,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "70b1-329f-6c6e-e6ce",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Leader",
             "id": "d899-ff9d-6071-010e",
@@ -68367,6 +68409,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "d68b-159f-8302-9948",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Lone Operative",
             "id": "d74b-601f-e1e1-de54",
