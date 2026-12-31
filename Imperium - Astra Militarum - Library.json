@@ -1687,7 +1687,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "*This unit can have up to two Leader units attached to it, provided no more than one of those units is a **^^Command Squad^^** unit. If it does, and this Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.*",
+            "$text": "*This unit can have up to two Leader units attached to it, provided no more than one of those units is a **^^Command Squad^^** unit.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -2352,7 +2352,21 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **designated**:\n▪ While a unit is **designated**, that unit has +3\" **detection range**.",
+            "$text": "In your Shooting phase, this unit can select one **visible** enemy unit within 24\". That enemy unit is **designated**:\n▪ While a unit is **designated**, that unit has +3\" **detection range**.",
+            "typeId": "9b8f-694b-e5e-b573"
+          }
+        ]
+      },
+      {
+        "name": "Enemy Position Identified",
+        "id": "cb8b-dedd-093f-1d2d",
+        "hidden": false,
+        "typeId": "9cc3-6d83-4dd3-9b64",
+        "typeName": "Abilities",
+        "characteristics": [
+          {
+            "name": "Description",
+            "$text": "**(Once per phase, per army)**: In your Shooting phase, you can select one **visible** enemy unit within 18\" of this unit. Friendly **ASTRA MILITARUM** units’ ranged attacks that target that enemy unit have **[IGNORES COVER]**.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -2362,7 +2376,7 @@
       {
         "name": "Voice Of Command",
         "id": "53c9-34f6-2443-a95e",
-        "description": "If your Army Faction is **^^Astra Militarum^^**, **^^Officer^^** models with this ability can issue Orders. Each **^^Officer^^**'s datasheet will specify how many Orders it can issue and which units are eligible to receive those Orders. Each time an **^^Officer^^** model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that **^^Officer^^** model to issue it to. **^^Officer^^** models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a **^^Transport^^** or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units, and if a unit being affected by an Order becomes Battle-shocked, that Order ceases to affect that unit.\n\n\nOnly **^^Astra Militarum^^** models gain the benefit of an Order issued to their unit.\n\n**MOVE! MOVE! MOVE!**\nAdd 3\" to the Move characteristic of models in this unit.\n\n**FIX BAYONETS!**\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\n**TAKE AIM!**\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\n**FIRST RANK, FIRE! SECOND RANK, FIRE!**\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\n**TAKE COVER!**\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\n**DUTY AND HONOUR!**\nImprove the Leadership and Objective Control characteristics of models in this unit by 1.",
+        "description": "If your Army Faction is **^^Astra Militarum^^**, **^^Officer^^** models with this ability can issue Orders. Each **^^Officer^^**'s datasheet will specify how many Orders it can issue and which units are eligible to receive those Orders. Each time an **^^Officer^^** model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that **^^Officer^^** model to issue it to. **^^Officer^^** models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a **^^Transport^^** or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units.\n\n\nOnly **^^Astra Militarum^^** models gain the benefit of an Order issued to their unit.\n\n**MOVE! MOVE! MOVE!**\nAdd 3\" to the Move characteristic of models in this unit.\n\n**FIX BAYONETS!**\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\n**TAKE AIM!**\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\n**FIRST RANK, FIRE! SECOND RANK, FIRE!**\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\n**TAKE COVER!**\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\n**DUTY AND HONOUR!**\nImprove the Leadership and Objective Control characteristics of models in this unit by 1.",
         "hidden": false,
         "modifiers": [
           {
@@ -9259,6 +9273,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "54f9-8008-6b6e-e68a",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Voice Of Command",
             "id": "8199-93f9-224-6c86",
@@ -34213,6 +34234,20 @@
         ],
         "infoLinks": [
           {
+            "name": "Tactical Leader",
+            "id": "1f79-740e-3d78-f02d",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "037b-3419-2634-1733",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Voice Of Command",
             "id": "7c6f-4215-60e0-15b4",
             "hidden": false,
@@ -34305,20 +34340,6 @@
                 "name": "Orders",
                 "$text": "This **OFFICER** can issue up to 3 Orders to:\n- **REGIMENT** units\n- **SQUADRON** units\n- **TITANIC** units",
                 "typeId": "36b-c3c9-245f-e97d"
-              }
-            ]
-          },
-          {
-            "name": "The Lord Solar",
-            "id": "ea84-ea61-c0c8-2dd6",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of your Command phase, If this model is on the battlefield, you gain 1CP.",
-                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
@@ -49497,6 +49518,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "b056-a7ca-ce22-b2c8",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "bb4d-5337-d17-f524",
             "hidden": false,
@@ -54404,6 +54432,20 @@
         ],
         "infoLinks": [
           {
+            "name": "Tactical Leader",
+            "id": "0bc7-2e12-d00f-b31e",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4511-6e56-4ed3-4510",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Voice Of Command",
             "id": "73f-8bd3-d2c2-8eca",
             "hidden": false,
@@ -54591,38 +54633,6 @@
                 "name": "Description",
                 "$text": "While this model is leading a unit, that unit can be affected by up to two different Orders at the same time.",
                 "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "Tactical Genius",
-            "id": "bb4d-65d3-bef6-db21",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Once per battle round, one unit from your army with this ability can use it when a friendly **^^Regiment^^** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1 CP.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "1d6e-2579-8e7f-1ed4",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
               }
             ]
           },
@@ -113473,6 +113483,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "32be-bb2d-dde5-eb33",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Voice Of Command",
             "id": "f25f-922b-f57c-12ae",
             "hidden": false,
@@ -116482,6 +116499,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "bcb6-3f4b-2ca7-165c",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Damaged: 1-6 Wounds Remaining",
             "id": "eeb0-880a-2016-1947",
@@ -129388,6 +129412,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "1556-9b56-fba6-4370"
+          },
+          {
+            "name": "Commissar",
+            "id": "50bc-804e-213c-b855",
+            "hidden": false,
+            "primary": false,
+            "targetId": "cf38-2338-aa71-ed56"
           }
         ],
         "constraints": [
@@ -129466,6 +129497,13 @@
           }
         ],
         "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "d841-12db-818e-90cc",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
           {
             "name": "Voice Of Command",
             "id": "f43f-2b3b-706f-fcb7",
@@ -129623,22 +129661,8 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly **^^Astra Militarum^^** unit is within 6\" of this model, you can re‑roll Battle‑shock and Leadership tests taken for that unit.",
+                "$text": "Friendly **ASTRA MILITARUM** units within 6\" of this model can re‑roll leadership rolls.",
                 "typeId": "8c8a-dbca-6a03-6124"
-              }
-            ]
-          },
-          {
-            "name": "Hero of Hades Hive",
-            "id": "1f34-424e-d574-12f6",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "In your Command phase, you can select one of the abilities in the Hero of Hades Hive section. Until the start of your next Command phase, this model has that ability.",
-                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
@@ -129651,7 +129675,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up or ended a move within 8\" of this model, and one friendly **^^Regiment^^** unit within 6\" of and visible to this model that has not made a Normal move or been targeted with the Fire Overwatch Stratagem this phase. That **^^Regiment^^**unit can then either:\n- Make a Normal move of up to D6\".\n- Shoot at that enemy unit, but only if it is an eligible target. Until the end of the phase, each time a model in that unit makes a ranged attack, an unmodified Hit roll of 6 is required to score a hit, irrespective of the attacking weapon’s Ballistic Skill or any modifiers.\n- Make a Surge move. To do so, roll one D6: models in that unit move a number of inches up to the result, but that unit must end that move as close as possible to the closest enemy unit (excluding **^^Aircraft^^**). When doing so, those models can be moved within Engagement Range of that enemy unit. That unit cannot make a Surge move while it is Battle‑shocked or within Engagement Range of one or more enemy units, and can only make one Surge move per phase.",
+                "$text": "In your opponent’s Movement phase, if this unit is **unengaged**, when an enemy unit ends a move within 8\" of this unit, you can use this ability. If you do, this unit can:\n- Make a Normal move of up to D3+3\".\n- Or: Make a **surge move** of up to D6\".\n- Shoot at that enemy unit, using **snap shooting**.",
                 "typeId": "8c8a-dbca-6a03-6124"
               }
             ]
@@ -129665,7 +129689,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The next Order issued by this model can be issued to one eligible friendly unit within 12\" of this model; if this is the first Order issued by a unit from your army this Command phase, that Order affects not only that eligible unit, but every other eligible friendly unit within 6\" of that eligible unit.",
+                "$text": "**(Once per battle round, per army):** When this model issues an Order to a friendly unit, you can use this ability. If you do, that Order is also issued to each eligible unit within 6\" of that friendly unit.",
                 "typeId": "8c8a-dbca-6a03-6124"
               }
             ]
@@ -130139,6 +130163,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "b927-8eeb-7cc3-8dec"
+          },
+          {
+            "name": "Commissar",
+            "id": "40ab-e9db-0fe5-b915",
+            "hidden": false,
+            "primary": false,
+            "targetId": "cf38-2338-aa71-ed56"
           }
         ],
         "constraints": [
@@ -130391,7 +130422,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, each time a friendly **^^Astra Militarum Regiment^^** unit disembarks from a **^^Transport^^** that is within 6\" of this model, after that unit has been set up, this model can issue 1 Order to that **^^Regiment^^** unit, regardless of how many Orders this model has already issued this turn.",
+                "$text": "In your Movement phase, each time a friendly **^^Astra Militarum Regiment^^** unit disembarks from a **^^Transport^^** that is within 12\" of this model, after that unit has been set up, this model can issue 1 Order to that **^^Regiment^^** unit, regardless of how many Orders this model has already issued this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -130406,6 +130437,34 @@
               {
                 "name": "Description",
                 "$text": "Each time this unit ends a Charge move, you can select one enemy unit within Engagement Range of it, then roll one D6: on a 2‑3, that enemy unit suffers D3 mortal wounds; on a 4‑5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Rush Them!",
+            "id": "b16f-4b02-43ea-2c94",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Movement phase, select up to one **visible** friendly **REGIMENT** unit within 9\" of this model. That unit has +1 to **advance/charge rolls** until the end of the turn.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Vox-net",
+            "id": "fd79-903c-831f-1c6e",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this model issues an Order, it can issue that Order to an eligible unit up to 12\" away.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -130966,6 +131025,13 @@
             "hidden": false,
             "primary": false,
             "targetId": "e4d8-c6a1-7c23-ae25"
+          },
+          {
+            "name": "Commissar",
+            "id": "a9d8-fe14-7765-b2c8",
+            "hidden": false,
+            "primary": false,
+            "targetId": "cf38-2338-aa71-ed56"
           }
         ],
         "constraints": [
@@ -131248,6 +131314,20 @@
               {
                 "name": "Description",
                 "$text": "Your army can only include one **^^Commissar Graves^^** or **^^Commissar Graves on Foot^^** unit.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Rush Them!",
+            "id": "bbdb-083c-9fa0-7924",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Movement phase, select up to one **visible** friendly **REGIMENT** unit within 9\" of this model. That unit has +1 to **advance/charge rolls** until the end of the turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -136140,6 +136220,15 @@
                 "value": 0
               }
             ],
+            "infoLinks": [
+              {
+                "name": "Enemy Position Identified",
+                "id": "cfce-9016-0c98-9c9e",
+                "hidden": false,
+                "targetId": "cb8b-dedd-093f-1d2d",
+                "type": "profile"
+              }
+            ],
             "modifiers": [
               {
                 "field": "hidden",
@@ -136162,7 +136251,7 @@
               {
                 "name": "Fire Zone Purge",
                 "id": "c0cb-43e7-e7e6-11ea",
-                "description": "- If a friendly **MILITARUM TEMPESTUS OFFICER** model is your **WARLORD**, friendly **TEMPESTUS SCIONS** units have:\n-- **BATTLELINE**.\n-- +1 **OC**.\n- When a friendly **MILITARUM TEMPESTUS** unit is **selected to shoot**, if that unit was set up this turn, that unit’s ranged attacks have +1 to **hit rolls**.",
+                "description": "- If a friendly **MILITARUM TEMPESTUS OFFICER** model is your **WARLORD**, friendly **TEMPESTUS SCIONS** units have:\n-- **BATTLELINE**.\n-- +1 **OC**.\n- When a friendly **MILITARUM TEMPESTUS** unit is **selected to shoot**, if that unit was set up this turn, that unit’s ranged attacks have +1 to **hit rolls**.\nFriendly **MILITARUM TEMPESTUS COMMAND SQUAD** units have the following ability: **Enemy Position Identified**.",
                 "hidden": false
               }
             ]
@@ -136598,7 +136687,7 @@
               {
                 "name": "Masters of Camouflage",
                 "id": "9878-8c91-dee3-c0a1",
-                "description": "Friendly **ASTRA MILITARUM** units (excluding **TITANIC** units) have **Stealth**.",
+                "description": "In your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly **ASTRA MILITARUM** units (excluding **TITANIC** units) more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
                 "hidden": false
               }
             ]
@@ -137190,6 +137279,15 @@
                 "value": 0
               }
             ],
+            "infoLinks": [
+              {
+                "name": "Enemy Position Identified",
+                "id": "a7bd-67ca-49db-ea50",
+                "hidden": false,
+                "targetId": "cb8b-dedd-093f-1d2d",
+                "type": "profile"
+              }
+            ],
             "modifiers": [
               {
                 "field": "hidden",
@@ -137212,7 +137310,7 @@
               {
                 "name": "Absolutist Principles",
                 "id": "6abe-1ad7-db07-37df",
-                "description": "Friendly **BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS** units have **ABHUMAN**.\n- Friendly **COMMISSAR** models can:\n-- Issue the Take Aim! Order.\n-- Issue 1 Order to a friendly **ABHUMAN** unit.\nThis **detachment** has the **ABHUMAN** tag and cannot be taken with another **ABHUMAN detachment**.",
+                "description": "Friendly **BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS** units have **ABHUMAN**.\n- Friendly **COMMISSAR** models can:\n-- Issue the Take Aim! Order.\n-- Issue 1 Order to a friendly **ABHUMAN** unit.\nFriendly**COMMISSAR/RATLINGS** units have the following ability: **Enemy Position Identified**.\nThis **detachment** has the **ABHUMAN** tag and cannot be taken with another **ABHUMAN detachment**.",
                 "hidden": false
               }
             ]
@@ -137309,6 +137407,13 @@
                 "hidden": false,
                 "targetId": "d4d2-6559-8f66-f975",
                 "type": "profile"
+              },
+              {
+                "name": "Enemy Position Identified",
+                "id": "a074-a0d6-ac8b-6fe2",
+                "hidden": false,
+                "targetId": "cb8b-dedd-093f-1d2d",
+                "type": "profile"
               }
             ],
             "modifiers": [
@@ -137333,7 +137438,7 @@
               {
                 "name": "Designated Targets",
                 "id": "0887-d27e-6238-e2b7",
-                "description": "Friendly **SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE** units have the Signal Flares ability.\n\nThis **detachment** has the **RECON** tag and cannot be taken with another **RECON detachment**.",
+                "description": "Friendly **SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE** units have the following abilities: **Signal Flares** and **Enemy Position Identified**.\n\nThis **detachment** has the **RECON** tag and cannot be taken with another **RECON detachment**.",
                 "hidden": false
               }
             ]
@@ -137643,7 +137748,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Officer^^** model only. While the bearer is leading a unit, each time a model in that unit makes a ranged attack, if that unit Remained Stationary this turn, a Critical Hit is scored on a successful unmodified Hit roll of 5+.",
+                        "$text": "**^^Officer^^** model only. Add 1 to the number of orders this **OFFICER** can issue and this **OFFICER** can issue orders to: **REGIMENT** units, **SQUADRON** units and **TITANIC** units.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
