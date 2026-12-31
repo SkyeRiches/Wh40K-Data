@@ -1236,6 +1236,13 @@
         ],
         "infoLinks": [
           {
+            "name": "Strategic Commander",
+            "id": "0e7a-e237-424b-99e8",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "9ae4-fb97-1652-8ad2",
             "hidden": false,
@@ -2098,6 +2105,20 @@
         ],
         "infoLinks": [
           {
+            "name": "Tactical Leader",
+            "id": "fcce-b3c5-0148-eb17",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "23af-c7bf-39bf-b575",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "245c-6475-1960-2a0d",
             "hidden": false,
@@ -2211,20 +2232,6 @@
                 "name": "Base",
                 "$text": "60mm",
                 "typeId": "nr-base-size"
-              }
-            ]
-          },
-          {
-            "name": "Hive Commander",
-            "id": "ba65-9542-51dd-8200",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP",
-                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
@@ -3201,7 +3208,7 @@
                       },
                       {
                         "name": "D",
-                        "$text": "2",
+                        "$text": "3",
                         "typeId": "3254-9fe6-d824-513e"
                       },
                       {
@@ -3577,7 +3584,7 @@
                   },
                   {
                     "name": "WS",
-                    "$text": "3+",
+                    "$text": "2+",
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
@@ -3621,7 +3628,7 @@
                   },
                   {
                     "name": "WS",
-                    "$text": "3+",
+                    "$text": "2+",
                     "typeId": "95d1-95f-45b4-11d6"
                   },
                   {
@@ -3636,7 +3643,7 @@
                   },
                   {
                     "name": "D",
-                    "$text": "1",
+                    "$text": "2",
                     "typeId": "3254-9fe6-d824-513e"
                   },
                   {
@@ -13561,7 +13568,7 @@
         ],
         "profiles": [
           {
-            "name": "Foul Spores (Aura)",
+            "name": "Foul Spores",
             "id": "a29d-56f5-8a83-57d0",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -13569,7 +13576,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Friendly **TYRANIDS** units within 6\" of this unit have **Stealth**.",
+                "$text": "While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is **shrouded**: While a unit is **shrouded**, when an enemy unit is **selected to shoot**, friendly **shrouded** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16253,7 +16260,7 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
@@ -17994,7 +18001,7 @@
                                   },
                                   {
                                     "name": "WS",
-                                    "$text": "4+",
+                                    "$text": "3+",
                                     "typeId": "95d1-95f-45b4-11d6"
                                   },
                                   {
@@ -18174,15 +18181,6 @@
                                 "type": "selectionEntryGroup"
                               }
                             ],
-                            "infoLinks": [
-                              {
-                                "name": "Blast",
-                                "id": "544b-9be8-872d-d9ab",
-                                "hidden": false,
-                                "targetId": "6c1f-1cf7-ff25-c99e",
-                                "type": "rule"
-                              }
-                            ],
                             "profiles": [
                               {
                                 "name": "Heavy venom cannon",
@@ -18198,7 +18196,7 @@
                                   },
                                   {
                                     "name": "A",
-                                    "$text": "D3",
+                                    "$text": "2",
                                     "typeId": "3bb-c35f-f54-fb08"
                                   },
                                   {
@@ -18208,22 +18206,22 @@
                                   },
                                   {
                                     "name": "S",
-                                    "$text": "9",
+                                    "$text": "12",
                                     "typeId": "2229-f494-25db-c5d3"
                                   },
                                   {
                                     "name": "AP",
-                                    "$text": "-2",
+                                    "$text": "-3",
                                     "typeId": "9ead-8a10-520-de15"
                                   },
                                   {
                                     "name": "D",
-                                    "$text": "3",
+                                    "$text": "D3+3",
                                     "typeId": "a354-c1c8-a745-f9e3"
                                   },
                                   {
                                     "name": "Keywords",
-                                    "$text": "Blast",
+                                    "$text": "",
                                     "typeId": "7f1b-8591-2fcf-d01c"
                                   }
                                 ]
@@ -18270,7 +18268,7 @@
                                   },
                                   {
                                     "name": "A",
-                                    "$text": "D6+1",
+                                    "$text": "4",
                                     "typeId": "3bb-c35f-f54-fb08"
                                   },
                                   {
@@ -18280,12 +18278,12 @@
                                   },
                                   {
                                     "name": "S",
-                                    "$text": "7",
+                                    "$text": "8",
                                     "typeId": "2229-f494-25db-c5d3"
                                   },
                                   {
                                     "name": "AP",
-                                    "$text": "-1",
+                                    "$text": "-2",
                                     "typeId": "9ead-8a10-520-de15"
                                   },
                                   {
@@ -18295,7 +18293,7 @@
                                   },
                                   {
                                     "name": "Keywords",
-                                    "$text": "Blast",
+                                    "$text": "Blast 2",
                                     "typeId": "7f1b-8591-2fcf-d01c"
                                   }
                                 ]
@@ -18347,7 +18345,7 @@
                                   },
                                   {
                                     "name": "WS",
-                                    "$text": "4+",
+                                    "$text": "3+",
                                     "typeId": "95d1-95f-45b4-11d6"
                                   },
                                   {
@@ -18516,7 +18514,7 @@
               },
               {
                 "name": "WS",
-                "$text": "4+",
+                "$text": "3+",
                 "typeId": "95d1-95f-45b4-11d6"
               },
               {
@@ -22427,22 +22425,22 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+1",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
                             "name": "BS",
-                            "$text": "2+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "8",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -22452,7 +22450,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Blast 2, Twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -22491,13 +22489,6 @@
                         "hidden": false,
                         "targetId": "cf93-ad4d-2f08-a79d",
                         "type": "rule"
-                      },
-                      {
-                        "name": "Blast",
-                        "id": "8546-d3cc-1457-9c60",
-                        "hidden": false,
-                        "targetId": "6c1f-1cf7-ff25-c99e",
-                        "type": "rule"
                       }
                     ],
                     "profiles": [
@@ -22515,32 +22506,32 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
                             "name": "BS",
-                            "$text": "3+",
+                            "$text": "4+",
                             "typeId": "94d-8a98-cf90-183e"
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "12",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "-2",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "3",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -28128,7 +28119,7 @@
                               },
                               {
                                 "name": "S",
-                                "$text": "4",
+                                "$text": "6",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
                               {
@@ -32708,6 +32699,20 @@
         ],
         "infoLinks": [
           {
+            "name": "Tactical Leader",
+            "id": "3931-923d-b651-6bbb",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "689a-ec6c-63eb-51ac",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "c1b-3112-2cfe-dac",
             "hidden": false,
@@ -32734,13 +32739,6 @@
             "hidden": false,
             "targetId": "86aa-437f-260b-5cad",
             "type": "rule"
-          },
-          {
-            "name": "Will of the Hive Mind",
-            "id": "66ae-5330-e14a-6f07",
-            "hidden": false,
-            "targetId": "13-98c1-d481-eb95",
-            "type": "profile"
           },
           {
             "name": "Leader",
