@@ -708,6 +708,20 @@
         ],
         "infoLinks": [
           {
+            "name": "Tactical Leader",
+            "id": "7b78-2f99-e8bb-3d97",
+            "hidden": false,
+            "targetId": "90ce-31b2-a3a9-aef6",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "6737-95e2-67f1-38af",
+            "hidden": false,
+            "targetId": "e0fa-3cbf-8c2d-1fb0",
+            "type": "rule"
+          },
+          {
             "name": "Deadly Demise",
             "id": "4868-8ba6-a021-5567",
             "hidden": false,
@@ -741,13 +755,6 @@
             "hidden": false,
             "targetId": "86aa-437f-260b-5cad",
             "type": "rule"
-          },
-          {
-            "name": "Will of the Hive Mind",
-            "id": "edb4-b975-82dc-c551",
-            "hidden": false,
-            "targetId": "13-98c1-d481-eb95",
-            "type": "profile"
           }
         ],
         "modifierGroups": [
@@ -11798,7 +11805,7 @@
               },
               {
                 "name": "A",
-                "$text": "D6+1",
+                "$text": "4",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -11808,12 +11815,12 @@
               },
               {
                 "name": "S",
-                "$text": "7",
+                "$text": "8",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-1",
+                "$text": "-2",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
@@ -11823,7 +11830,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "Blast 2",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -11860,15 +11867,6 @@
             "value": 0
           }
         ],
-        "infoLinks": [
-          {
-            "name": "Blast",
-            "id": "a401-8242-8687-ef8f",
-            "hidden": false,
-            "targetId": "6c1f-1cf7-ff25-c99e",
-            "type": "rule"
-          }
-        ],
         "profiles": [
           {
             "name": "Heavy venom cannon",
@@ -11884,7 +11882,7 @@
               },
               {
                 "name": "A",
-                "$text": "D3",
+                "$text": "2",
                 "typeId": "3bb-c35f-f54-fb08"
               },
               {
@@ -11894,22 +11892,22 @@
               },
               {
                 "name": "S",
-                "$text": "9",
+                "$text": "12",
                 "typeId": "2229-f494-25db-c5d3"
               },
               {
                 "name": "AP",
-                "$text": "-2",
+                "$text": "-3",
                 "typeId": "9ead-8a10-520-de15"
               },
               {
                 "name": "D",
-                "$text": "3",
+                "$text": "D3+3",
                 "typeId": "a354-c1c8-a745-f9e3"
               },
               {
                 "name": "Keywords",
-                "$text": "Blast",
+                "$text": "",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -17395,7 +17393,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Null Nodules",
+                    "name": "Enhanced Senses (UPGRADE)",
                     "id": "9ea8-c4dd-d536-1929",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -17403,7 +17401,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Tyranids Monster^^** only. Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.",
+                        "$text": "**CARNIFEXES** unit only. This unit has +1 **BS**.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -17633,7 +17631,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Tyranids Monster^^** only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                        "$text": "**^^Tyranids Monster^^** model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
